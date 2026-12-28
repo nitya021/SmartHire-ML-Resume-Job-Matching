@@ -1,0 +1,893 @@
+{
+  "datasets": {
+    "resumes": "data/processed/resumes_clean.csv",
+    "naukri": "data/processed/jobs_naukri_clean.csv",
+    "linkedin": "data/processed/jobs_linkedin_clean.csv"
+  },
+  "load_stats": {
+    "by_source": {
+      "naukri": {
+        "rows_loaded": 21906,
+        "missing_or_blank_descriptions_excluded": 4,
+        "rows_retained": 21902
+      },
+      "linkedin": {
+        "rows_loaded": 119064,
+        "missing_or_blank_descriptions_excluded": 14,
+        "rows_retained": 119050
+      }
+    },
+    "total_loaded": 140970,
+    "total_excluded_missing_desc": 18,
+    "total_retained": 140952
+  },
+  "vectorizer_config": {
+    "ngram_range": [
+      1,
+      1
+    ],
+    "min_df": 2,
+    "max_df": 0.9,
+    "max_features": 100000,
+    "sublinear_tf": true,
+    "dtype": "float32",
+    "vocabulary_size": 100000,
+    "fit_seconds": 73.91
+  },
+  "combined_top10_source_mix": {
+    "naukri": 1080,
+    "linkedin": 580
+  },
+  "evaluation_note": "No human-annotated (resume, job) relevance labels exist in the SmartHire datasets. Precision@K values reported here are deterministic title-keyword PROXY metrics using CATEGORY_TITLE_PATTERNS in src/models/recommender.py, not ground-truth relevance.",
+  "summary_by_market": {
+    "naukri": {
+      "pool_size": 21902,
+      "n_resumes_evaluated": 166,
+      "mean_top1_similarity": 0.2391,
+      "median_top1_similarity": 0.2249,
+      "mean_top10_similarity": 0.2021,
+      "mean_proxy_precision_at_5": 0.494,
+      "mean_proxy_precision_at_10": 0.4771,
+      "unique_jobs_in_top5": 595,
+      "top5_catalog_coverage_pct": 2.717
+    },
+    "linkedin": {
+      "pool_size": 119050,
+      "n_resumes_evaluated": 166,
+      "mean_top1_similarity": 0.2237,
+      "median_top1_similarity": 0.2172,
+      "mean_top10_similarity": 0.1827,
+      "mean_proxy_precision_at_5": 0.4771,
+      "mean_proxy_precision_at_10": 0.4988,
+      "unique_jobs_in_top5": 552,
+      "top5_catalog_coverage_pct": 0.464
+    },
+    "combined": {
+      "pool_size": 140952,
+      "n_resumes_evaluated": 166,
+      "mean_top1_similarity": 0.2532,
+      "median_top1_similarity": 0.2434,
+      "mean_top10_similarity": 0.2141,
+      "mean_proxy_precision_at_5": 0.4783,
+      "mean_proxy_precision_at_10": 0.488,
+      "unique_jobs_in_top5": 593,
+      "top5_catalog_coverage_pct": 0.421
+    }
+  },
+  "per_category_proxy_metrics": [
+    {
+      "category": "Hadoop",
+      "n_resumes": 7,
+      "naukri_p@5": 1.0,
+      "naukri_p@10": 0.9429,
+      "linkedin_p@5": 0.5143,
+      "linkedin_p@10": 0.6
+    },
+    {
+      "category": "Automation Testing",
+      "n_resumes": 7,
+      "naukri_p@5": 0.8571,
+      "naukri_p@10": 0.8286,
+      "linkedin_p@5": 0.6571,
+      "linkedin_p@10": 0.7714
+    },
+    {
+      "category": "Java Developer",
+      "n_resumes": 13,
+      "naukri_p@5": 0.7692,
+      "naukri_p@10": 0.7692,
+      "linkedin_p@5": 0.4308,
+      "linkedin_p@10": 0.4923
+    },
+    {
+      "category": "Database",
+      "n_resumes": 11,
+      "naukri_p@5": 0.7636,
+      "naukri_p@10": 0.8364,
+      "linkedin_p@5": 0.8909,
+      "linkedin_p@10": 0.9364
+    },
+    {
+      "category": "SAP Developer",
+      "n_resumes": 6,
+      "naukri_p@5": 0.7333,
+      "naukri_p@10": 0.7,
+      "linkedin_p@5": 0.9333,
+      "linkedin_p@10": 0.85
+    },
+    {
+      "category": "ETL Developer",
+      "n_resumes": 5,
+      "naukri_p@5": 0.68,
+      "naukri_p@10": 0.58,
+      "linkedin_p@5": 0.84,
+      "linkedin_p@10": 0.76
+    },
+    {
+      "category": "Network Security Engineer",
+      "n_resumes": 5,
+      "naukri_p@5": 0.68,
+      "naukri_p@10": 0.56,
+      "linkedin_p@5": 0.84,
+      "linkedin_p@10": 0.82
+    },
+    {
+      "category": "Civil Engineer",
+      "n_resumes": 6,
+      "naukri_p@5": 0.6667,
+      "naukri_p@10": 0.6833,
+      "linkedin_p@5": 0.6333,
+      "linkedin_p@10": 0.6
+    },
+    {
+      "category": "Health and fitness",
+      "n_resumes": 6,
+      "naukri_p@5": 0.6,
+      "naukri_p@10": 0.45,
+      "linkedin_p@5": 0.5667,
+      "linkedin_p@10": 0.5167
+    },
+    {
+      "category": "Sales",
+      "n_resumes": 5,
+      "naukri_p@5": 0.52,
+      "naukri_p@10": 0.56,
+      "linkedin_p@5": 0.6,
+      "linkedin_p@10": 0.64
+    },
+    {
+      "category": "Data Science",
+      "n_resumes": 10,
+      "naukri_p@5": 0.52,
+      "naukri_p@10": 0.53,
+      "linkedin_p@5": 0.4,
+      "linkedin_p@10": 0.51
+    },
+    {
+      "category": "Web Designing",
+      "n_resumes": 4,
+      "naukri_p@5": 0.5,
+      "naukri_p@10": 0.475,
+      "linkedin_p@5": 0.4,
+      "linkedin_p@10": 0.3
+    },
+    {
+      "category": "PMO",
+      "n_resumes": 3,
+      "naukri_p@5": 0.4667,
+      "naukri_p@10": 0.3667,
+      "linkedin_p@5": 0.3333,
+      "linkedin_p@10": 0.4333
+    },
+    {
+      "category": "DotNet Developer",
+      "n_resumes": 7,
+      "naukri_p@5": 0.4571,
+      "naukri_p@10": 0.4143,
+      "linkedin_p@5": 0.5429,
+      "linkedin_p@10": 0.6714
+    },
+    {
+      "category": "Electrical Engineering",
+      "n_resumes": 5,
+      "naukri_p@5": 0.4,
+      "naukri_p@10": 0.42,
+      "linkedin_p@5": 0.64,
+      "linkedin_p@10": 0.68
+    },
+    {
+      "category": "Advocate",
+      "n_resumes": 10,
+      "naukri_p@5": 0.4,
+      "naukri_p@10": 0.41,
+      "linkedin_p@5": 0.5,
+      "linkedin_p@10": 0.5
+    },
+    {
+      "category": "Python Developer",
+      "n_resumes": 6,
+      "naukri_p@5": 0.3333,
+      "naukri_p@10": 0.3667,
+      "linkedin_p@5": 0.3333,
+      "linkedin_p@10": 0.4333
+    },
+    {
+      "category": "Testing",
+      "n_resumes": 7,
+      "naukri_p@5": 0.3143,
+      "naukri_p@10": 0.2571,
+      "linkedin_p@5": 0.2286,
+      "linkedin_p@10": 0.2429
+    },
+    {
+      "category": "Business Analyst",
+      "n_resumes": 6,
+      "naukri_p@5": 0.3,
+      "naukri_p@10": 0.25,
+      "linkedin_p@5": 0.3,
+      "linkedin_p@10": 0.2667
+    },
+    {
+      "category": "Mechanical Engineer",
+      "n_resumes": 5,
+      "naukri_p@5": 0.28,
+      "naukri_p@10": 0.24,
+      "linkedin_p@5": 0.48,
+      "linkedin_p@10": 0.42
+    },
+    {
+      "category": "HR",
+      "n_resumes": 10,
+      "naukri_p@5": 0.22,
+      "naukri_p@10": 0.23,
+      "linkedin_p@5": 0.2,
+      "linkedin_p@10": 0.19
+    },
+    {
+      "category": "Arts",
+      "n_resumes": 6,
+      "naukri_p@5": 0.2,
+      "naukri_p@10": 0.1333,
+      "linkedin_p@5": 0.0667,
+      "linkedin_p@10": 0.05
+    },
+    {
+      "category": "DevOps Engineer",
+      "n_resumes": 7,
+      "naukri_p@5": 0.0571,
+      "naukri_p@10": 0.0571,
+      "linkedin_p@5": 0.2,
+      "linkedin_p@10": 0.1714
+    },
+    {
+      "category": "Operations Manager",
+      "n_resumes": 4,
+      "naukri_p@5": 0.05,
+      "naukri_p@10": 0.075,
+      "linkedin_p@5": 0.0,
+      "linkedin_p@10": 0.025
+    },
+    {
+      "category": "Blockchain",
+      "n_resumes": 5,
+      "naukri_p@5": 0.0,
+      "naukri_p@10": 0.04,
+      "linkedin_p@5": 0.24,
+      "linkedin_p@10": 0.28
+    }
+  ],
+  "sample_recommendations": {
+    "Data Science": {
+      "naukri": {
+        "top_5": [
+          {
+            "source": "naukri",
+            "title": "Sr Data Scietist",
+            "company": "Karvy Analytics Limited",
+            "location": "Hyderabad",
+            "experience": "4-8 yrs",
+            "skills": "Analytics & Business Intelligence",
+            "similarity_score": 0.1789
+          },
+          {
+            "source": "naukri",
+            "title": "DATA VISUALIZER",
+            "company": "AHEX TECHNOLOGIES",
+            "location": "Hyderabad / Secunderabad",
+            "experience": "2-7 yrs",
+            "skills": "Marketing",
+            "similarity_score": 0.168
+          },
+          {
+            "source": "naukri",
+            "title": "Prin Program Manager",
+            "company": "Microsoft India (R and D) Pvt Ltd",
+            "location": "Hyderabad / Secunderabad",
+            "experience": "15-18 yrs",
+            "skills": "IT Software - Application Programming",
+            "similarity_score": 0.1643
+          },
+          {
+            "source": "naukri",
+            "title": "Data Scientist (bangalore)",
+            "company": "Aether Infotech Pvt. Ltd.",
+            "location": "Bengaluru, United States (U.S)",
+            "experience": "4-9 yrs",
+            "skills": "IT Software - Application Programming",
+            "similarity_score": 0.1562
+          },
+          {
+            "source": "naukri",
+            "title": "UI/JavaScript Architect /Developer for Analytics Product Company",
+            "company": "Consult BI",
+            "location": "Bengaluru / Bangalore",
+            "experience": "2-8 yrs",
+            "skills": "IT Software - Application Programming",
+            "similarity_score": 0.1522
+          }
+        ],
+        "top1_overlapping_terms": [
+          {
+            "term": "bayes",
+            "weight": 0.0212
+          },
+          {
+            "term": "analytics",
+            "weight": 0.015
+          },
+          {
+            "term": "d3",
+            "weight": 0.0141
+          },
+          {
+            "term": "svm",
+            "weight": 0.0102
+          },
+          {
+            "term": "python",
+            "weight": 0.0095
+          },
+          {
+            "term": "js",
+            "weight": 0.0091
+          },
+          {
+            "term": "tableau",
+            "weight": 0.0073
+          },
+          {
+            "term": "data",
+            "weight": 0.0063
+          }
+        ]
+      },
+      "linkedin": {
+        "top_5": [
+          {
+            "source": "linkedin",
+            "title": "Content Development | Data Science & NLP",
+            "company": "Way2Class",
+            "location": "United States",
+            "experience": null,
+            "skills": null,
+            "similarity_score": 0.2056
+          },
+          {
+            "source": "linkedin",
+            "title": "Machine Learning Engineer- 10+year exp*",
+            "company": "Q1 Technologies, Inc.",
+            "location": "Sunnyvale, CA",
+            "experience": null,
+            "skills": null,
+            "similarity_score": 0.1922
+          },
+          {
+            "source": "linkedin",
+            "title": "Python Developer with AI/ML Skills",
+            "company": "Tata Consultancy Services",
+            "location": "Charlotte, NC",
+            "experience": "Entry level",
+            "skills": "Python",
+            "similarity_score": 0.1703
+          },
+          {
+            "source": "linkedin",
+            "title": "Palantir Developer",
+            "company": "Tata Consultancy Services",
+            "location": "Cleveland, OH",
+            "experience": "Entry level",
+            "skills": "Data Modelling , Big Data",
+            "similarity_score": 0.166
+          },
+          {
+            "source": "linkedin",
+            "title": "Data Scientist (Human Services experience)",
+            "company": "FUSTIS LLC",
+            "location": "Washington DC-Baltimore Area",
+            "experience": null,
+            "skills": null,
+            "similarity_score": 0.1622
+          }
+        ],
+        "top1_overlapping_terms": [
+          {
+            "term": "sentiment",
+            "weight": 0.0224
+          },
+          {
+            "term": "matplotlib",
+            "weight": 0.012
+          },
+          {
+            "term": "scikit",
+            "weight": 0.0116
+          },
+          {
+            "term": "chatbot",
+            "weight": 0.0102
+          },
+          {
+            "term": "python",
+            "weight": 0.009
+          },
+          {
+            "term": "spacy",
+            "weight": 0.0081
+          },
+          {
+            "term": "nltk",
+            "weight": 0.0078
+          },
+          {
+            "term": "science",
+            "weight": 0.0069
+          }
+        ]
+      }
+    },
+    "Java Developer": {
+      "naukri": {
+        "top_5": [
+          {
+            "source": "naukri",
+            "title": "Java, jsf",
+            "company": "Advantage One Human Resourcing Pvt LTd",
+            "location": "Hyderabad, Bengaluru Bangalore",
+            "experience": "7-9 yrs",
+            "skills": "IT Software - Other",
+            "similarity_score": 0.2263
+          },
+          {
+            "source": "naukri",
+            "title": "Java Developers with Websphere Application Server Experience.",
+            "company": "Confidential",
+            "location": "Bengaluru",
+            "experience": "3-5 yrs",
+            "skills": "IT Software - Application Programming",
+            "similarity_score": 0.2262
+          },
+          {
+            "source": "naukri",
+            "title": "Principal Software Engineer",
+            "company": "Confidential",
+            "location": "Hyderabad",
+            "experience": "9-14 yrs",
+            "skills": "IT Software - Application Programming",
+            "similarity_score": 0.2222
+          },
+          {
+            "source": "naukri",
+            "title": "java Script, java Developer",
+            "company": "Magna Infotech Pvt Ltd",
+            "location": "Hyderabad",
+            "experience": "2-7 yrs",
+            "skills": "IT Software - Application Programming",
+            "similarity_score": 0.2211
+          },
+          {
+            "source": "naukri",
+            "title": "java Script, Front end Developer, ui Developer",
+            "company": "Magna Infotech Pvt Ltd",
+            "location": "Hyderabad",
+            "experience": "3-8 yrs",
+            "skills": "IT Software - Application Programming",
+            "similarity_score": 0.2203
+          }
+        ],
+        "top1_overlapping_terms": [
+          {
+            "term": "java",
+            "weight": 0.1054
+          },
+          {
+            "term": "developer",
+            "weight": 0.0651
+          },
+          {
+            "term": "pvt",
+            "weight": 0.0245
+          },
+          {
+            "term": "details",
+            "weight": 0.0185
+          },
+          {
+            "term": "description",
+            "weight": 0.0094
+          },
+          {
+            "term": "company",
+            "weight": 0.0035
+          }
+        ]
+      },
+      "linkedin": {
+        "top_5": [
+          {
+            "source": "linkedin",
+            "title": "Salesforce Developer",
+            "company": "VySystems",
+            "location": "New York, United States",
+            "experience": "Mid-Senior level",
+            "skills": null,
+            "similarity_score": 0.2169
+          },
+          {
+            "source": "linkedin",
+            "title": "EXT JS Developer",
+            "company": "Collabera",
+            "location": "Charlotte, NC",
+            "experience": "Entry level",
+            "skills": "Ext JS,javascript,MVC",
+            "similarity_score": 0.1939
+          },
+          {
+            "source": "linkedin",
+            "title": "Java Full Stack Developer (only on W2)",
+            "company": "International Systems Technologies Inc.",
+            "location": "United States",
+            "experience": null,
+            "skills": null,
+            "similarity_score": 0.1878
+          },
+          {
+            "source": "linkedin",
+            "title": "Core Java Developer",
+            "company": "Info Way Solutions",
+            "location": "Austin, Texas Metropolitan Area",
+            "experience": "Mid-Senior level",
+            "skills": null,
+            "similarity_score": 0.1851
+          },
+          {
+            "source": "linkedin",
+            "title": "Java Developer",
+            "company": "NAVA Software Solutions",
+            "location": "Fort Lauderdale, FL",
+            "experience": "Entry level",
+            "skills": null,
+            "similarity_score": 0.1731
+          }
+        ],
+        "top1_overlapping_terms": [
+          {
+            "term": "exprience",
+            "weight": 0.1793
+          },
+          {
+            "term": "developer",
+            "weight": 0.0376
+          }
+        ]
+      }
+    },
+    "HR": {
+      "naukri": {
+        "top_5": [
+          {
+            "source": "naukri",
+            "title": "Area Sales Manager - MNC FMCG CO - Open Tamil Nadu",
+            "company": "PAN India Recruiters hiring for Area Sales Manager - MNC FMCG CO - Open Tamil Nadu",
+            "location": "Chennai, Madurai, Coimbatore",
+            "experience": "8-12 yrs",
+            "skills": "Sales",
+            "similarity_score": 0.1867
+          },
+          {
+            "source": "naukri",
+            "title": "Career Opportunity with Accenture-recruitment",
+            "company": "Confidential",
+            "location": "Bengaluru",
+            "experience": "1-5 yrs",
+            "skills": "HR",
+            "similarity_score": 0.1767
+          },
+          {
+            "source": "naukri",
+            "title": "Government Jobs for Fresher Graduates",
+            "company": "Local Job Search",
+            "location": "Bengaluru, Mumbai, Chennai, Pune, Hyderabad, Coimbatore",
+            "experience": "0-1 yrs",
+            "skills": "Accounts",
+            "similarity_score": 0.146
+          },
+          {
+            "source": "naukri",
+            "title": "Accounts Executive (male Candidate Only)",
+            "company": "Sruthi Total Hr Solutions Pvt Ltd hiring for Leading MNC",
+            "location": "Chennai",
+            "experience": "0-3 yrs",
+            "skills": "Accounts",
+            "similarity_score": 0.1335
+          },
+          {
+            "source": "naukri",
+            "title": "Urgent Opening for HR",
+            "company": "Care IT Solutions Pvt Ltd",
+            "location": "Bengaluru / Bangalore",
+            "experience": "0-1 yrs",
+            "skills": "HR",
+            "similarity_score": 0.1334
+          }
+        ],
+        "top1_overlapping_terms": [
+          {
+            "term": "tamil",
+            "weight": 0.0635
+          },
+          {
+            "term": "nadu",
+            "weight": 0.0593
+          },
+          {
+            "term": "secondary",
+            "weight": 0.0281
+          },
+          {
+            "term": "mba",
+            "weight": 0.0262
+          },
+          {
+            "term": "details",
+            "weight": 0.0059
+          },
+          {
+            "term": "company",
+            "weight": 0.0019
+          },
+          {
+            "term": "description",
+            "weight": 0.0018
+          }
+        ]
+      },
+      "linkedin": {
+        "top_5": [
+          {
+            "source": "linkedin",
+            "title": "Salesforce Developer",
+            "company": "VySystems",
+            "location": "New York, United States",
+            "experience": "Mid-Senior level",
+            "skills": null,
+            "similarity_score": 0.1346
+          },
+          {
+            "source": "linkedin",
+            "title": "DevOps Engineer - Only W2",
+            "company": "Congensys Corp",
+            "location": "Chicago, IL",
+            "experience": null,
+            "skills": null,
+            "similarity_score": 0.1315
+          },
+          {
+            "source": "linkedin",
+            "title": "Sr Python Developer",
+            "company": "Siri InfoSolutions Inc",
+            "location": "United States",
+            "experience": null,
+            "skills": null,
+            "similarity_score": 0.1146
+          },
+          {
+            "source": "linkedin",
+            "title": "Private Equity Associate",
+            "company": "Howard-Sloan Search",
+            "location": "New York City Metropolitan Area",
+            "experience": "Mid-Senior level",
+            "skills": null,
+            "similarity_score": 0.1071
+          },
+          {
+            "source": "linkedin",
+            "title": "Senior Salesforce Developer",
+            "company": "Mphasis",
+            "location": "New York, United States",
+            "experience": "Mid-Senior level",
+            "skills": null,
+            "similarity_score": 0.1057
+          }
+        ],
+        "top1_overlapping_terms": [
+          {
+            "term": "exprience",
+            "weight": 0.1346
+          }
+        ]
+      }
+    },
+    "Mechanical Engineer": {
+      "naukri": {
+        "top_5": [
+          {
+            "source": "naukri",
+            "title": "Sr. Executive/ Assistant Manager - Materials (Purchase)",
+            "company": "Godrej Industries Ltd",
+            "location": "Mumbai",
+            "experience": "3-4 yrs",
+            "skills": "Supply Chain",
+            "similarity_score": 0.2434
+          },
+          {
+            "source": "naukri",
+            "title": "Capital Procurement",
+            "company": "BIO JOBZ( Medulla Recruitment Services Pvt Ltd)",
+            "location": "Mumbai",
+            "experience": "10-15 yrs",
+            "skills": "Supply Chain",
+            "similarity_score": 0.2388
+          },
+          {
+            "source": "naukri",
+            "title": "Assistant Manager - Techno Commercial",
+            "company": "Orient Cement",
+            "location": "Hyderabad / Secunderabad",
+            "experience": "5-7 yrs",
+            "skills": "Supply Chain",
+            "similarity_score": 0.2323
+          },
+          {
+            "source": "naukri",
+            "title": "Open SCM (metro Projects)",
+            "company": "Excel Enterprises hiring for our client",
+            "location": "Lucknow, Delhi / NCR(National Capital Region)",
+            "experience": "12-22 yrs",
+            "skills": "Supply Chain",
+            "similarity_score": 0.2268
+          },
+          {
+            "source": "naukri",
+            "title": "Estimation Engineer Trainee",
+            "company": "Amar Polymers",
+            "location": "Chennai",
+            "experience": "0-0 yrs",
+            "skills": "Supply Chain",
+            "similarity_score": 0.2242
+          }
+        ],
+        "top1_overlapping_terms": [
+          {
+            "term": "engg",
+            "weight": 0.0329
+          },
+          {
+            "term": "pneumatic",
+            "weight": 0.0161
+          },
+          {
+            "term": "procurement",
+            "weight": 0.0137
+          },
+          {
+            "term": "vendor",
+            "weight": 0.0111
+          },
+          {
+            "term": "cost",
+            "weight": 0.0091
+          },
+          {
+            "term": "automation",
+            "weight": 0.0075
+          },
+          {
+            "term": "assemblies",
+            "weight": 0.0075
+          },
+          {
+            "term": "engineering",
+            "weight": 0.0072
+          }
+        ]
+      },
+      "linkedin": {
+        "top_5": [
+          {
+            "source": "linkedin",
+            "title": "Mechanical Engineer",
+            "company": "SPG Consulting",
+            "location": "Texas, United States",
+            "experience": "Associate",
+            "skills": null,
+            "similarity_score": 0.2455
+          },
+          {
+            "source": "linkedin",
+            "title": "HVAC Product Engineer",
+            "company": "Dunham-Bush USA",
+            "location": "Homestead, FL",
+            "experience": "Entry level",
+            "skills": "Minimum 2 years relevant working experiences and industries, added advantages if have relevant experiences in Air-cooled, water-cooled, screw and centrifugal comps product design, testing and manufacturing process.Organizational skills necessary to manage multiple assignments and priorities.Good written and verbal English communication skills and presentation skills. Possess strong management skills and ability to train others.Effective planning and control of multiple concurrent projects.Proficient in the use of Microsoft Outlook, Excel, PowerPoint, and Word. Knowledge of engineering software such as Solidworks, Inventor, FEA, Visual Basic, AutoCAD, would be an added advantage.Education Requirements: Candidates must possess at least a Bachelor's or Professional Degree in Mechanical Engineering. PI3c0df15c9043-29462-34272400",
+            "similarity_score": 0.2287
+          },
+          {
+            "source": "linkedin",
+            "title": "Senior Procurement Manager",
+            "company": "Brightpath Associates LLC",
+            "location": "Boca Raton, FL",
+            "experience": "Mid-Senior level",
+            "skills": null,
+            "similarity_score": 0.2213
+          },
+          {
+            "source": "linkedin",
+            "title": "Electrical Estimator",
+            "company": "Industry Standard Electric, Inc.",
+            "location": "Turlock, CA",
+            "experience": null,
+            "skills": null,
+            "similarity_score": 0.2148
+          },
+          {
+            "source": "linkedin",
+            "title": "Mechanical Estimator",
+            "company": "Diamond Peak Recruiting",
+            "location": "Seattle, WA",
+            "experience": "Mid-Senior level",
+            "skills": null,
+            "similarity_score": 0.2103
+          }
+        ],
+        "top1_overlapping_terms": [
+          {
+            "term": "quotation",
+            "weight": 0.0161
+          },
+          {
+            "term": "valves",
+            "weight": 0.0124
+          },
+          {
+            "term": "assemblies",
+            "weight": 0.0087
+          },
+          {
+            "term": "po",
+            "weight": 0.007
+          },
+          {
+            "term": "mechanical",
+            "weight": 0.0064
+          },
+          {
+            "term": "procurement",
+            "weight": 0.0061
+          },
+          {
+            "term": "actuators",
+            "weight": 0.0055
+          },
+          {
+            "term": "cost",
+            "weight": 0.0055
+          }
+        ]
+      }
+    }
+  },
+  "figures": [
+    "reports/figures/12_recommender_similarity_dist.png",
+    "reports/figures/13_recommender_proxy_precision_at_k.png"
+  ]
+}

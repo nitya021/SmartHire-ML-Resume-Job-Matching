@@ -1,0 +1,795 @@
+{
+  "ground_truth_labels_available": false,
+  "found_label_columns": [],
+  "supervised_models_status": {
+    "logistic_regression": "implemented_not_trained_no_labels",
+    "xgboost": "implemented_not_trained_no_labels_and_xgboost_not_installed",
+    "xgboost_installed": false,
+    "saved_model_artifact": null,
+    "evaluation_metrics_computed": null
+  },
+  "alternative_implemented": {
+    "name": "TransparentFitScorer (non-learned weighted heuristic)",
+    "base_weights": {
+      "skill_overlap": 0.4,
+      "experience_match": 0.25,
+      "education_match": 0.15,
+      "text_similarity": 0.2
+    },
+    "missing_feature_handling": "Re-normalize weights strictly over non-NaN features per pair (no fabrication)."
+  },
+  "feature_availability_pct_by_market": {
+    "skill_overlap": {
+      "linkedin": 100.0,
+      "naukri": 100.0
+    },
+    "experience_match": {
+      "linkedin": 26.99,
+      "naukri": 38.55
+    },
+    "education_match": {
+      "linkedin": 82.41,
+      "naukri": 91.57
+    },
+    "text_similarity": {
+      "linkedin": 100.0,
+      "naukri": 100.0
+    }
+  },
+  "audit_pair_count": 3320,
+  "sample_pair_count": 80,
+  "descriptive_means_top5_vs_random": [
+    {
+      "pool_group": "Random Job",
+      "source": "linkedin",
+      "n_pairs": 20,
+      "skill_overlap_mean": 0.1426,
+      "skill_overlap_non_null": 18,
+      "experience_match_mean": 0.7333,
+      "experience_match_non_null": 5,
+      "education_match_mean": 0.9778,
+      "education_match_non_null": 18,
+      "text_similarity_mean": 0.027,
+      "text_similarity_non_null": 20,
+      "heuristic_fit_score_mean": 0.3084,
+      "heuristic_fit_score_non_null": 20
+    },
+    {
+      "pool_group": "Random Job",
+      "source": "naukri",
+      "n_pairs": 20,
+      "skill_overlap_mean": 0.1049,
+      "skill_overlap_non_null": 17,
+      "experience_match_mean": 0.36,
+      "experience_match_non_null": 5,
+      "education_match_mean": 0.42,
+      "education_match_non_null": 20,
+      "text_similarity_mean": 0.0354,
+      "text_similarity_non_null": 20,
+      "heuristic_fit_score_mean": 0.1737,
+      "heuristic_fit_score_non_null": 20
+    },
+    {
+      "pool_group": "Top-5 Retrieved",
+      "source": "linkedin",
+      "n_pairs": 20,
+      "skill_overlap_mean": 0.3616,
+      "skill_overlap_non_null": 19,
+      "experience_match_mean": 0.3333,
+      "experience_match_non_null": 3,
+      "education_match_mean": 0.9273,
+      "education_match_non_null": 11,
+      "text_similarity_mean": 0.1784,
+      "text_similarity_non_null": 20,
+      "heuristic_fit_score_mean": 0.3736,
+      "heuristic_fit_score_non_null": 20
+    },
+    {
+      "pool_group": "Top-5 Retrieved",
+      "source": "naukri",
+      "n_pairs": 20,
+      "skill_overlap_mean": 0.6068,
+      "skill_overlap_non_null": 19,
+      "experience_match_mean": 0.825,
+      "experience_match_non_null": 5,
+      "education_match_mean": 0.48,
+      "education_match_non_null": 20,
+      "text_similarity_mean": 0.1939,
+      "text_similarity_non_null": 20,
+      "heuristic_fit_score_mean": 0.5079,
+      "heuristic_fit_score_non_null": 20
+    }
+  ],
+  "showcase_pairs": [
+    {
+      "label": "Data Scien | NA | Top-1",
+      "category": "Data Science",
+      "source": "naukri",
+      "tag": "Top-1",
+      "title": "Sr Data Scietist",
+      "heuristic_fit_score": 0.4077,
+      "missing_features": "experience_match",
+      "contrib_skill_overlap": 0.32,
+      "contrib_experience_match": 0.0,
+      "contrib_education_match": 0.04,
+      "contrib_text_similarity": 0.0477,
+      "detail": {
+        "skill": {
+          "candidate_skill_count": 22,
+          "job_skill_count": 10,
+          "matched_skills": [
+            "data science",
+            "javascript",
+            "machine learning",
+            "python",
+            "sql",
+            "tableau"
+          ],
+          "missing_skills": [
+            "communication",
+            "data analysis",
+            "hive",
+            "statistics"
+          ]
+        },
+        "experience": {
+          "candidate_years": null,
+          "job_min_years": 4.0,
+          "job_max_years": 8.0,
+          "job_exp_source": "naukri_numeric_range"
+        },
+        "education": {
+          "candidate_education": "Bachelor's",
+          "candidate_tier": 3,
+          "job_education": "Doctorate/PhD",
+          "job_tier": 5
+        },
+        "text_similarity": 0.1789
+      }
+    },
+    {
+      "label": "Data Scien | NA | Random",
+      "category": "Data Science",
+      "source": "naukri",
+      "tag": "Random",
+      "title": "Civil Site Engineer",
+      "heuristic_fit_score": 0.042,
+      "missing_features": "experience_match",
+      "contrib_skill_overlap": 0.0,
+      "contrib_experience_match": 0.0,
+      "contrib_education_match": 0.04,
+      "contrib_text_similarity": 0.002,
+      "detail": {
+        "skill": {
+          "candidate_skill_count": 22,
+          "job_skill_count": 1,
+          "matched_skills": [],
+          "missing_skills": [
+            "project management"
+          ]
+        },
+        "experience": {
+          "candidate_years": null,
+          "job_min_years": 0.0,
+          "job_max_years": 5.0,
+          "job_exp_source": "naukri_numeric_range"
+        },
+        "education": {
+          "candidate_education": "Bachelor's",
+          "candidate_tier": 3,
+          "job_education": "Doctorate/PhD",
+          "job_tier": 5
+        },
+        "text_similarity": 0.0074
+      }
+    },
+    {
+      "label": "Data Scien | LI | Top-1",
+      "category": "Data Science",
+      "source": "linkedin",
+      "tag": "Top-1",
+      "title": "Content Development | Data Science & NLP",
+      "heuristic_fit_score": 0.4085,
+      "missing_features": "experience_match",
+      "contrib_skill_overlap": 0.3137,
+      "contrib_experience_match": 0.0,
+      "contrib_education_match": 0.04,
+      "contrib_text_similarity": 0.0548,
+      "detail": {
+        "skill": {
+          "candidate_skill_count": 22,
+          "job_skill_count": 17,
+          "matched_skills": [
+            "data science",
+            "git",
+            "machine learning",
+            "nlp",
+            "numpy",
+            "pandas",
+            "python",
+            "scikit-learn",
+            "sql",
+            "tableau"
+          ],
+          "missing_skills": [
+            "aws",
+            "azure",
+            "gcp",
+            "hadoop",
+            "leadership",
+            "power bi",
+            "spark"
+          ]
+        },
+        "experience": {
+          "candidate_years": null,
+          "job_min_years": 4.0,
+          "job_max_years": 5.0,
+          "job_exp_source": "description_regex"
+        },
+        "education": {
+          "candidate_education": "Bachelor's",
+          "candidate_tier": 3,
+          "job_education": "Doctorate/PhD",
+          "job_tier": 5
+        },
+        "text_similarity": 0.2056
+      }
+    },
+    {
+      "label": "Data Scien | LI | Random",
+      "category": "Data Science",
+      "source": "linkedin",
+      "tag": "Random",
+      "title": "Demand Generation Manager",
+      "heuristic_fit_score": 0.2087,
+      "missing_features": "experience_match",
+      "contrib_skill_overlap": 0.0,
+      "contrib_experience_match": 0.0,
+      "contrib_education_match": 0.2,
+      "contrib_text_similarity": 0.0087,
+      "detail": {
+        "skill": {
+          "candidate_skill_count": 22,
+          "job_skill_count": 4,
+          "matched_skills": [],
+          "missing_skills": [
+            "communication",
+            "healthcare",
+            "marketing",
+            "sales"
+          ]
+        },
+        "experience": {
+          "candidate_years": null,
+          "job_min_years": 3.0,
+          "job_max_years": 8.0,
+          "job_exp_source": "linkedin_tier_approx"
+        },
+        "education": {
+          "candidate_education": "Bachelor's",
+          "candidate_tier": 3,
+          "job_education": "Bachelor's",
+          "job_tier": 3
+        },
+        "text_similarity": 0.0327
+      }
+    },
+    {
+      "label": "Java Devel | NA | Top-1",
+      "category": "Java Developer",
+      "source": "naukri",
+      "tag": "Top-1",
+      "title": "Java, jsf",
+      "heuristic_fit_score": 0.7137,
+      "missing_features": "experience_match",
+      "contrib_skill_overlap": 0.5333,
+      "contrib_experience_match": 0.0,
+      "contrib_education_match": 0.12,
+      "contrib_text_similarity": 0.0603,
+      "detail": {
+        "skill": {
+          "candidate_skill_count": 3,
+          "job_skill_count": 1,
+          "matched_skills": [
+            "java"
+          ],
+          "missing_skills": []
+        },
+        "experience": {
+          "candidate_years": null,
+          "job_min_years": 7.0,
+          "job_max_years": 9.0,
+          "job_exp_source": "naukri_numeric_range"
+        },
+        "education": {
+          "candidate_education": "Bachelor's",
+          "candidate_tier": 3,
+          "job_education": "Master's",
+          "job_tier": 4
+        },
+        "text_similarity": 0.2263
+      }
+    },
+    {
+      "label": "Java Devel | NA | Random",
+      "category": "Java Developer",
+      "source": "naukri",
+      "tag": "Random",
+      "title": "Performance Tuning Testing Lead",
+      "heuristic_fit_score": 0.2606,
+      "missing_features": "experience_match",
+      "contrib_skill_overlap": 0.1333,
+      "contrib_experience_match": 0.0,
+      "contrib_education_match": 0.12,
+      "contrib_text_similarity": 0.0073,
+      "detail": {
+        "skill": {
+          "candidate_skill_count": 3,
+          "job_skill_count": 4,
+          "matched_skills": [
+            "communication"
+          ],
+          "missing_skills": [
+            "excel",
+            "linux",
+            "sql"
+          ]
+        },
+        "experience": {
+          "candidate_years": null,
+          "job_min_years": 8.0,
+          "job_max_years": 11.0,
+          "job_exp_source": "naukri_numeric_range"
+        },
+        "education": {
+          "candidate_education": "Bachelor's",
+          "candidate_tier": 3,
+          "job_education": "Master's",
+          "job_tier": 4
+        },
+        "text_similarity": 0.0272
+      }
+    },
+    {
+      "label": "Java Devel | LI | Top-1",
+      "category": "Java Developer",
+      "source": "linkedin",
+      "tag": "Top-1",
+      "title": "Salesforce Developer",
+      "heuristic_fit_score": 0.0723,
+      "missing_features": "experience_match, education_match",
+      "contrib_skill_overlap": 0.0,
+      "contrib_experience_match": 0.0,
+      "contrib_education_match": 0.0,
+      "contrib_text_similarity": 0.0723,
+      "detail": {
+        "skill": {
+          "candidate_skill_count": 3,
+          "job_skill_count": 1,
+          "matched_skills": [],
+          "missing_skills": [
+            "salesforce"
+          ]
+        },
+        "experience": {
+          "candidate_years": null,
+          "job_min_years": 3.0,
+          "job_max_years": 8.0,
+          "job_exp_source": "linkedin_tier_approx"
+        },
+        "education": {
+          "candidate_education": "Bachelor's",
+          "candidate_tier": 3,
+          "job_education": null,
+          "job_tier": null
+        },
+        "text_similarity": 0.2169
+      }
+    },
+    {
+      "label": "Java Devel | LI | Random",
+      "category": "Java Developer",
+      "source": "linkedin",
+      "tag": "Random",
+      "title": "Registered Nurse",
+      "heuristic_fit_score": 0.4715,
+      "missing_features": "experience_match",
+      "contrib_skill_overlap": 0.2667,
+      "contrib_experience_match": 0.0,
+      "contrib_education_match": 0.2,
+      "contrib_text_similarity": 0.0048,
+      "detail": {
+        "skill": {
+          "candidate_skill_count": 3,
+          "job_skill_count": 2,
+          "matched_skills": [
+            "communication"
+          ],
+          "missing_skills": [
+            "healthcare"
+          ]
+        },
+        "experience": {
+          "candidate_years": null,
+          "job_min_years": 2.0,
+          "job_max_years": 2.0,
+          "job_exp_source": "description_regex"
+        },
+        "education": {
+          "candidate_education": "Bachelor's",
+          "candidate_tier": 3,
+          "job_education": "Bachelor's",
+          "job_tier": 3
+        },
+        "text_similarity": 0.0181
+      }
+    },
+    {
+      "label": "HR | NA | Top-1",
+      "category": "HR",
+      "source": "naukri",
+      "tag": "Top-1",
+      "title": "Area Sales Manager - MNC FMCG CO - Open Tamil Nadu",
+      "heuristic_fit_score": 0.1586,
+      "missing_features": "none",
+      "contrib_skill_overlap": 0.0,
+      "contrib_experience_match": 0.0312,
+      "contrib_education_match": 0.09,
+      "contrib_text_similarity": 0.0373,
+      "detail": {
+        "skill": {
+          "candidate_skill_count": 0,
+          "job_skill_count": 3,
+          "matched_skills": [],
+          "missing_skills": [
+            "business development",
+            "marketing",
+            "sales"
+          ]
+        },
+        "experience": {
+          "candidate_years": 1.0,
+          "job_min_years": 8.0,
+          "job_max_years": 12.0,
+          "job_exp_source": "naukri_numeric_range"
+        },
+        "education": {
+          "candidate_education": "Master's",
+          "candidate_tier": 4,
+          "job_education": "Doctorate/PhD",
+          "job_tier": 5
+        },
+        "text_similarity": 0.1867
+      }
+    },
+    {
+      "label": "HR | NA | Random",
+      "category": "HR",
+      "source": "naukri",
+      "tag": "Random",
+      "title": "Technical Specialist",
+      "heuristic_fit_score": 0.1458,
+      "missing_features": "none",
+      "contrib_skill_overlap": 0.0,
+      "contrib_experience_match": 0.05,
+      "contrib_education_match": 0.09,
+      "contrib_text_similarity": 0.0058,
+      "detail": {
+        "skill": {
+          "candidate_skill_count": 0,
+          "job_skill_count": 5,
+          "matched_skills": [],
+          "missing_skills": [
+            "compliance",
+            "healthcare",
+            "java",
+            "php",
+            "sql"
+          ]
+        },
+        "experience": {
+          "candidate_years": 1.0,
+          "job_min_years": 5.0,
+          "job_max_years": 7.0,
+          "job_exp_source": "naukri_numeric_range"
+        },
+        "education": {
+          "candidate_education": "Master's",
+          "candidate_tier": 4,
+          "job_education": "Doctorate/PhD",
+          "job_tier": 5
+        },
+        "text_similarity": 0.0288
+      }
+    },
+    {
+      "label": "HR | LI | Top-1",
+      "category": "HR",
+      "source": "linkedin",
+      "tag": "Top-1",
+      "title": "Salesforce Developer",
+      "heuristic_fit_score": 0.1297,
+      "missing_features": "education_match",
+      "contrib_skill_overlap": 0.0,
+      "contrib_experience_match": 0.098,
+      "contrib_education_match": 0.0,
+      "contrib_text_similarity": 0.0317,
+      "detail": {
+        "skill": {
+          "candidate_skill_count": 0,
+          "job_skill_count": 1,
+          "matched_skills": [],
+          "missing_skills": [
+            "salesforce"
+          ]
+        },
+        "experience": {
+          "candidate_years": 1.0,
+          "job_min_years": 3.0,
+          "job_max_years": 8.0,
+          "job_exp_source": "linkedin_tier_approx"
+        },
+        "education": {
+          "candidate_education": "Master's",
+          "candidate_tier": 4,
+          "job_education": null,
+          "job_tier": null
+        },
+        "text_similarity": 0.1346
+      }
+    },
+    {
+      "label": "HR | LI | Random",
+      "category": "HR",
+      "source": "linkedin",
+      "tag": "Random",
+      "title": "Program Manager",
+      "heuristic_fit_score": 0.2416,
+      "missing_features": "none",
+      "contrib_skill_overlap": 0.0,
+      "contrib_experience_match": 0.0833,
+      "contrib_education_match": 0.15,
+      "contrib_text_similarity": 0.0083,
+      "detail": {
+        "skill": {
+          "candidate_skill_count": 0,
+          "job_skill_count": 4,
+          "matched_skills": [],
+          "missing_skills": [
+            "communication",
+            "legal",
+            "project management",
+            "scrum"
+          ]
+        },
+        "experience": {
+          "candidate_years": 1.0,
+          "job_min_years": 3.0,
+          "job_max_years": 8.0,
+          "job_exp_source": "linkedin_tier_approx"
+        },
+        "education": {
+          "candidate_education": "Master's",
+          "candidate_tier": 4,
+          "job_education": "Bachelor's",
+          "job_tier": 3
+        },
+        "text_similarity": 0.0415
+      }
+    },
+    {
+      "label": "Mechanical | NA | Top-1",
+      "category": "Mechanical Engineer",
+      "source": "naukri",
+      "tag": "Top-1",
+      "title": "Sr. Executive/ Assistant Manager - Materials (Purchase)",
+      "heuristic_fit_score": 0.7182,
+      "missing_features": "experience_match",
+      "contrib_skill_overlap": 0.5333,
+      "contrib_experience_match": 0.0,
+      "contrib_education_match": 0.12,
+      "contrib_text_similarity": 0.0649,
+      "detail": {
+        "skill": {
+          "candidate_skill_count": 8,
+          "job_skill_count": 1,
+          "matched_skills": [
+            "supply chain"
+          ],
+          "missing_skills": []
+        },
+        "experience": {
+          "candidate_years": null,
+          "job_min_years": 3.0,
+          "job_max_years": 4.0,
+          "job_exp_source": "naukri_numeric_range"
+        },
+        "education": {
+          "candidate_education": "Master's",
+          "candidate_tier": 4,
+          "job_education": "Doctorate/PhD",
+          "job_tier": 5
+        },
+        "text_similarity": 0.2434
+      }
+    },
+    {
+      "label": "Mechanical | NA | Random",
+      "category": "Mechanical Engineer",
+      "source": "naukri",
+      "tag": "Random",
+      "title": "Microsoft Dynamics CRM - Techno Functional Consultant",
+      "heuristic_fit_score": 0.3233,
+      "missing_features": "experience_match",
+      "contrib_skill_overlap": 0.1778,
+      "contrib_experience_match": 0.0,
+      "contrib_education_match": 0.12,
+      "contrib_text_similarity": 0.0255,
+      "detail": {
+        "skill": {
+          "candidate_skill_count": 8,
+          "job_skill_count": 3,
+          "matched_skills": [
+            "excel"
+          ],
+          "missing_skills": [
+            "communication",
+            "crm"
+          ]
+        },
+        "experience": {
+          "candidate_years": null,
+          "job_min_years": 6.0,
+          "job_max_years": 11.0,
+          "job_exp_source": "naukri_numeric_range"
+        },
+        "education": {
+          "candidate_education": "Master's",
+          "candidate_tier": 4,
+          "job_education": "Doctorate/PhD",
+          "job_tier": 5
+        },
+        "text_similarity": 0.0957
+      }
+    },
+    {
+      "label": "Mechanical | LI | Top-1",
+      "category": "Mechanical Engineer",
+      "source": "linkedin",
+      "tag": "Top-1",
+      "title": "Mechanical Engineer",
+      "heuristic_fit_score": 0.5702,
+      "missing_features": "experience_match",
+      "contrib_skill_overlap": 0.3047,
+      "contrib_experience_match": 0.0,
+      "contrib_education_match": 0.2,
+      "contrib_text_similarity": 0.0655,
+      "detail": {
+        "skill": {
+          "candidate_skill_count": 8,
+          "job_skill_count": 7,
+          "matched_skills": [
+            "budgeting",
+            "legal",
+            "marketing",
+            "sales"
+          ],
+          "missing_skills": [
+            "autocad",
+            "communication",
+            "solidworks"
+          ]
+        },
+        "experience": {
+          "candidate_years": null,
+          "job_min_years": 1.0,
+          "job_max_years": 4.0,
+          "job_exp_source": "linkedin_tier_approx"
+        },
+        "education": {
+          "candidate_education": "Master's",
+          "candidate_tier": 4,
+          "job_education": "Master's",
+          "job_tier": 4
+        },
+        "text_similarity": 0.2455
+      }
+    },
+    {
+      "label": "Mechanical | LI | Random",
+      "category": "Mechanical Engineer",
+      "source": "linkedin",
+      "tag": "Random",
+      "title": "Senior Program Manager",
+      "heuristic_fit_score": 0.4267,
+      "missing_features": "experience_match",
+      "contrib_skill_overlap": 0.2133,
+      "contrib_experience_match": 0.0,
+      "contrib_education_match": 0.2,
+      "contrib_text_similarity": 0.0134,
+      "detail": {
+        "skill": {
+          "candidate_skill_count": 8,
+          "job_skill_count": 5,
+          "matched_skills": [
+            "budgeting",
+            "legal"
+          ],
+          "missing_skills": [
+            "jira",
+            "machine learning",
+            "project management"
+          ]
+        },
+        "experience": {
+          "candidate_years": null,
+          "job_min_years": 3.0,
+          "job_max_years": 8.0,
+          "job_exp_source": "linkedin_tier_approx"
+        },
+        "education": {
+          "candidate_education": "Master's",
+          "candidate_tier": 4,
+          "job_education": "Bachelor's",
+          "job_tier": 3
+        },
+        "text_similarity": 0.0503
+      }
+    }
+  ],
+  "required_labeled_dataset_schema": {
+    "required_columns": [
+      {
+        "name": "resume_id",
+        "type": "str",
+        "description": "Unique candidate/resume identifier (used for GroupKFold to prevent leakage)."
+      },
+      {
+        "name": "job_id",
+        "type": "str",
+        "description": "Unique job posting identifier (prefixed with source market)."
+      },
+      {
+        "name": "source",
+        "type": "str",
+        "description": "Market source ('naukri' or 'linkedin')."
+      },
+      {
+        "name": "label",
+        "type": "int {0, 1}",
+        "description": "Real recruiter decision: 1 = shortlisted/interviewed/hired, 0 = rejected/not shortlisted."
+      }
+    ],
+    "recommended_optional_columns": [
+      {
+        "name": "stage",
+        "type": "str",
+        "description": "Pipeline stage (screened, interviewed, offered, hired, rejected)."
+      },
+      {
+        "name": "decision_timestamp",
+        "type": "datetime",
+        "description": "Enables temporal train/test split to simulate production."
+      },
+      {
+        "name": "reviewer_id",
+        "type": "str",
+        "description": "Allows inter-annotator agreement checks and bias auditing."
+      }
+    ],
+    "minimum_guidance": "Recommend at least 1,000+ labeled pairs across 100+ distinct candidates and 100+ distinct jobs, with both positive and negative outcomes per job family, evaluated using StratifiedGroupKFold by resume_id (or time-based split if timestamps are present)."
+  },
+  "figures": [
+    "reports/figures/20_fit_feature_availability.png",
+    "reports/figures/21_fit_feature_distributions.png",
+    "reports/figures/22_fit_sample_contributions.png"
+  ],
+  "limitations": [
+    "No ground-truth shortlisted/rejected/hired (resume, job) labels exist; supervised Accuracy/Precision/Recall/F1/ROC-AUC cannot be measured.",
+    "xgboost is not currently installed in .venv; build_xgboost_pipeline() raises a clear ImportError rather than substituting another algorithm.",
+    "heuristic_fit_score weights (0.40/0.25/0.15/0.20) are domain-chosen transparent defaults, NOT empirically learned or calibrated probabilities.",
+    "Skill, experience, and education features rely on lexical regexes; processed CSVs omit Naukri's raw `education` column, so education uses description text.",
+    "LinkedIn categorical experience tiers map to approximate year ranges (documented heuristic), introducing uncertainty vs. exact numeric requirements."
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "common_job_schema": [
+    "title",
+    "company",
+    "location",
+    "skills",
+    "description",
+    "experience"
+  ],
+  "outputs": [
+    {
+      "stage": "interim",
+      "path": "data/interim/resumes_cleaned.csv",
+      "purpose": "Cleaned resumes (all rows preserved with `is_exact_duplicate` flag)"
+    },
+    {
+      "stage": "interim",
+      "path": "data/interim/naukri_standardized.csv",
+      "purpose": "Standardized Naukri jobs with provenance, duplicate flag, and separate raw INR salary"
+    },
+    {
+      "stage": "interim",
+      "path": "data/interim/linkedin_standardized.csv",
+      "purpose": "Standardized LinkedIn jobs with provenance, duplicate flag, and separate salary/currency columns"
+    },
+    {
+      "stage": "processed",
+      "path": "data/processed/resumes_clean.csv",
+      "purpose": "Cleaned & exact-deduplicated resumes ready for modeling/splitting"
+    },
+    {
+      "stage": "processed",
+      "path": "data/processed/jobs_naukri_clean.csv",
+      "purpose": "Cleaned & composite-deduplicated Naukri jobs (common 6-column schema)"
+    },
+    {
+      "stage": "processed",
+      "path": "data/processed/jobs_linkedin_clean.csv",
+      "purpose": "Cleaned & composite-deduplicated LinkedIn jobs (common 6-column schema)"
+    }
+  ],
+  "resumes": {
+    "rows_before": 962,
+    "rows_after_dedup": 166,
+    "removed_exact_duplicates": 796,
+    "raw_exact_row_duplicates": 796,
+    "raw_resume_text_duplicates": 796,
+    "cleaned_exact_row_duplicates": 796,
+    "cleaned_resume_text_duplicates": 796,
+    "new_duplicates_introduced_by_cleaning": 0,
+    "conflicting_labels_raw_count": 0,
+    "conflicting_labels_cleaned_count": 0,
+    "conflicting_label_examples": [],
+    "categories_unchanged": true,
+    "missing_before": {
+      "Category": {
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "Resume": {
+        "missing_count": 0,
+        "missing_pct": 0.0
+      }
+    },
+    "missing_after": {
+      "Category": {
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "Resume": {
+        "missing_count": 0,
+        "missing_pct": 0.0
+      }
+    },
+    "category_counts": [
+      {
+        "category": "Java Developer",
+        "before": 84,
+        "after": 13,
+        "removed_duplicates": 71
+      },
+      {
+        "category": "Testing",
+        "before": 70,
+        "after": 7,
+        "removed_duplicates": 63
+      },
+      {
+        "category": "DevOps Engineer",
+        "before": 55,
+        "after": 7,
+        "removed_duplicates": 48
+      },
+      {
+        "category": "Python Developer",
+        "before": 48,
+        "after": 6,
+        "removed_duplicates": 42
+      },
+      {
+        "category": "Web Designing",
+        "before": 45,
+        "after": 4,
+        "removed_duplicates": 41
+      },
+      {
+        "category": "HR",
+        "before": 44,
+        "after": 10,
+        "removed_duplicates": 34
+      },
+      {
+        "category": "Hadoop",
+        "before": 42,
+        "after": 7,
+        "removed_duplicates": 35
+      },
+      {
+        "category": "Sales",
+        "before": 40,
+        "after": 5,
+        "removed_duplicates": 35
+      },
+      {
+        "category": "Data Science",
+        "before": 40,
+        "after": 10,
+        "removed_duplicates": 30
+      },
+      {
+        "category": "Mechanical Engineer",
+        "before": 40,
+        "after": 5,
+        "removed_duplicates": 35
+      },
+      {
+        "category": "ETL Developer",
+        "before": 40,
+        "after": 5,
+        "removed_duplicates": 35
+      },
+      {
+        "category": "Blockchain",
+        "before": 40,
+        "after": 5,
+        "removed_duplicates": 35
+      },
+      {
+        "category": "Operations Manager",
+        "before": 40,
+        "after": 4,
+        "removed_duplicates": 36
+      },
+      {
+        "category": "Arts",
+        "before": 36,
+        "after": 6,
+        "removed_duplicates": 30
+      },
+      {
+        "category": "Database",
+        "before": 33,
+        "after": 11,
+        "removed_duplicates": 22
+      },
+      {
+        "category": "Health and fitness",
+        "before": 30,
+        "after": 6,
+        "removed_duplicates": 24
+      },
+      {
+        "category": "PMO",
+        "before": 30,
+        "after": 3,
+        "removed_duplicates": 27
+      },
+      {
+        "category": "Electrical Engineering",
+        "before": 30,
+        "after": 5,
+        "removed_duplicates": 25
+      },
+      {
+        "category": "Business Analyst",
+        "before": 28,
+        "after": 6,
+        "removed_duplicates": 22
+      },
+      {
+        "category": "DotNet Developer",
+        "before": 28,
+        "after": 7,
+        "removed_duplicates": 21
+      },
+      {
+        "category": "Automation Testing",
+        "before": 26,
+        "after": 7,
+        "removed_duplicates": 19
+      },
+      {
+        "category": "Network Security Engineer",
+        "before": 25,
+        "after": 5,
+        "removed_duplicates": 20
+      },
+      {
+        "category": "Civil Engineer",
+        "before": 24,
+        "after": 6,
+        "removed_duplicates": 18
+      },
+      {
+        "category": "SAP Developer",
+        "before": 24,
+        "after": 6,
+        "removed_duplicates": 18
+      },
+      {
+        "category": "Advocate",
+        "before": 20,
+        "after": 10,
+        "removed_duplicates": 10
+      }
+    ]
+  },
+  "naukri": {
+    "rows_before": 22000,
+    "rows_after_dedup": 21906,
+    "removed_composite_duplicates": 94,
+    "dedup_key": [
+      "title",
+      "company",
+      "location",
+      "description"
+    ],
+    "duplicate_investigation": {
+      "exact_raw_rows": 0,
+      "uniq_id_duplicates": 0,
+      "jobid_duplicates": 90,
+      "description_only_duplicates_not_removed": 940,
+      "title_company_description_duplicates": 150,
+      "title_company_location_description_duplicates": 94,
+      "cross_location_same_title_company_desc": 56
+    },
+    "experience_standardization": {
+      "status_counts": {
+        "standardized": 21884,
+        "preserved_unparseable": 112,
+        "missing": 4
+      },
+      "preserved_unparseable_examples": {
+        "Not Mentioned": 111,
+        "3 - -1 yrs": 1
+      }
+    },
+    "short_descriptions_under_20_chars": 0,
+    "missing_before_mapped": {
+      "jobtitle": {
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "company": {
+        "missing_count": 4,
+        "missing_pct": 0.02
+      },
+      "joblocation_address": {
+        "missing_count": 501,
+        "missing_pct": 2.28
+      },
+      "skills": {
+        "missing_count": 528,
+        "missing_pct": 2.4
+      },
+      "jobdescription": {
+        "missing_count": 4,
+        "missing_pct": 0.02
+      },
+      "experience": {
+        "missing_count": 4,
+        "missing_pct": 0.02
+      }
+    },
+    "missing_after": {
+      "title": {
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "company": {
+        "missing_count": 4,
+        "missing_pct": 0.02
+      },
+      "location": {
+        "missing_count": 501,
+        "missing_pct": 2.29
+      },
+      "skills": {
+        "missing_count": 527,
+        "missing_pct": 2.41
+      },
+      "description": {
+        "missing_count": 4,
+        "missing_pct": 0.02
+      },
+      "experience": {
+        "missing_count": 4,
+        "missing_pct": 0.02
+      }
+    },
+    "salary_handling": "Kept separate as `salary_raw_inr` in interim file only; not merged with USD.",
+    "skills_note": "Raw Naukri `skills` contains 45 functional-area labels; preserved as-is without fabrication."
+  },
+  "linkedin": {
+    "rows_before": 123849,
+    "rows_after_dedup": 119064,
+    "removed_composite_duplicates": 4785,
+    "dedup_key": [
+      "title",
+      "company",
+      "location",
+      "description"
+    ],
+    "duplicate_investigation": {
+      "job_id_duplicates": 0,
+      "description_only_duplicates_not_removed": 16310,
+      "title_company_description_duplicates": 12901,
+      "title_company_location_description_duplicates": 4785,
+      "cross_location_same_title_company_desc": 8116
+    },
+    "experience_standardization": {
+      "status_counts": {
+        "preserved_categorical": 94440,
+        "missing": 29409
+      },
+      "label_counts_after_dedup": {
+        "Mid-Senior level": 39805,
+        "Entry level": 34698,
+        "Associate": 9460,
+        "Director": 3600,
+        "Internship": 1373,
+        "Executive": 1186
+      }
+    },
+    "short_descriptions_under_20_chars": 25,
+    "missing_before_mapped": {
+      "title": {
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "company_name": {
+        "missing_count": 1719,
+        "missing_pct": 1.39
+      },
+      "location": {
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "skills_desc": {
+        "missing_count": 121410,
+        "missing_pct": 98.03
+      },
+      "description": {
+        "missing_count": 7,
+        "missing_pct": 0.01
+      },
+      "formatted_experience_level": {
+        "missing_count": 29409,
+        "missing_pct": 23.75
+      }
+    },
+    "missing_after": {
+      "title": {
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "company": {
+        "missing_count": 1712,
+        "missing_pct": 1.44
+      },
+      "location": {
+        "missing_count": 0,
+        "missing_pct": 0.0
+      },
+      "skills": {
+        "missing_count": 116888,
+        "missing_pct": 98.17
+      },
+      "description": {
+        "missing_count": 14,
+        "missing_pct": 0.01
+      },
+      "experience": {
+        "missing_count": 28942,
+        "missing_pct": 24.31
+      }
+    },
+    "salary_handling": "Kept separate with original `currency` and `pay_period` in interim file only; not merged with INR.",
+    "skills_note": "Raw LinkedIn `skills_desc` is 98.03% missing; missing values preserved without fabrication. Companion `jobs/job_skills.csv` was not joined in this step."
+  }
+}

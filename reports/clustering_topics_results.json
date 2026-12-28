@@ -1,0 +1,1433 @@
+{
+  "dataset_stats": {
+    "load_stats": {
+      "by_source": {
+        "naukri": {
+          "rows_loaded": 21906,
+          "missing_or_blank_descriptions_excluded": 4,
+          "rows_retained": 21902
+        },
+        "linkedin": {
+          "rows_loaded": 119064,
+          "missing_or_blank_descriptions_excluded": 14,
+          "rows_retained": 119050
+        }
+      },
+      "total_loaded": 140970,
+      "total_excluded_missing_desc": 18,
+      "total_retained": 140952
+    },
+    "ultra_short_dropped_under_20_chars": 25,
+    "valid_full_corpus_rows": 140927,
+    "main_sample_rows": 8000,
+    "sub_sample_rows": 2500,
+    "tfidf_vocab_size": 14203
+  },
+  "elbow_silhouette_sweep": [
+    {
+      "k": 2,
+      "inertia": 7356.07,
+      "silhouette_cosine": 0.0406
+    },
+    {
+      "k": 3,
+      "inertia": 7303.17,
+      "silhouette_cosine": 0.0298
+    },
+    {
+      "k": 4,
+      "inertia": 7263.07,
+      "silhouette_cosine": 0.03
+    },
+    {
+      "k": 5,
+      "inertia": 7231.99,
+      "silhouette_cosine": 0.0253
+    },
+    {
+      "k": 6,
+      "inertia": 7210.02,
+      "silhouette_cosine": 0.0205
+    },
+    {
+      "k": 7,
+      "inertia": 7193.39,
+      "silhouette_cosine": 0.0125
+    },
+    {
+      "k": 8,
+      "inertia": 7176.36,
+      "silhouette_cosine": 0.0206
+    },
+    {
+      "k": 9,
+      "inertia": 7156.08,
+      "silhouette_cosine": 0.0145
+    },
+    {
+      "k": 10,
+      "inertia": 7142.75,
+      "silhouette_cosine": 0.0208
+    },
+    {
+      "k": 11,
+      "inertia": 7123.11,
+      "silhouette_cosine": 0.0165
+    },
+    {
+      "k": 12,
+      "inertia": 7113.29,
+      "silhouette_cosine": 0.0121
+    }
+  ],
+  "selected_k": 10,
+  "apples_to_apples_comparison_n2500": {
+    "kmeans_silhouette_cosine": 0.0222,
+    "hierarchical_silhouette_cosine": 0.0133,
+    "adjusted_rand_index": 0.2935
+  },
+  "dimensionality_reduction": {
+    "svd_components": 50,
+    "svd_explained_variance_sum": 0.1603,
+    "pca_explained_variance_ratio": [
+      0.1265,
+      0.0747
+    ]
+  },
+  "cluster_source_breakdown_full_corpus": [
+    {
+      "cluster": 0,
+      "linkedin": 20688,
+      "naukri": 150,
+      "total": 20838,
+      "naukri_pct": 0.7,
+      "linkedin_pct": 99.3
+    },
+    {
+      "cluster": 1,
+      "linkedin": 18471,
+      "naukri": 9,
+      "total": 18480,
+      "naukri_pct": 0.0,
+      "linkedin_pct": 100.0
+    },
+    {
+      "cluster": 2,
+      "linkedin": 0,
+      "naukri": 587,
+      "total": 587,
+      "naukri_pct": 100.0,
+      "linkedin_pct": 0.0
+    },
+    {
+      "cluster": 3,
+      "linkedin": 1,
+      "naukri": 19931,
+      "total": 19932,
+      "naukri_pct": 100.0,
+      "linkedin_pct": 0.0
+    },
+    {
+      "cluster": 4,
+      "linkedin": 15924,
+      "naukri": 11,
+      "total": 15935,
+      "naukri_pct": 0.1,
+      "linkedin_pct": 99.9
+    },
+    {
+      "cluster": 5,
+      "linkedin": 18351,
+      "naukri": 465,
+      "total": 18816,
+      "naukri_pct": 2.5,
+      "linkedin_pct": 97.5
+    },
+    {
+      "cluster": 6,
+      "linkedin": 22029,
+      "naukri": 4,
+      "total": 22033,
+      "naukri_pct": 0.0,
+      "linkedin_pct": 100.0
+    },
+    {
+      "cluster": 7,
+      "linkedin": 8866,
+      "naukri": 9,
+      "total": 8875,
+      "naukri_pct": 0.1,
+      "linkedin_pct": 99.9
+    },
+    {
+      "cluster": 8,
+      "linkedin": 4257,
+      "naukri": 126,
+      "total": 4383,
+      "naukri_pct": 2.9,
+      "linkedin_pct": 97.1
+    },
+    {
+      "cluster": 9,
+      "linkedin": 10438,
+      "naukri": 610,
+      "total": 11048,
+      "naukri_pct": 5.5,
+      "linkedin_pct": 94.5
+    }
+  ],
+  "cluster_top_terms": {
+    "0": [
+      "experience",
+      "work",
+      "team",
+      "s",
+      "time",
+      "skills",
+      "sales",
+      "looking",
+      "clients",
+      "role"
+    ],
+    "1": [
+      "equipment",
+      "work",
+      "safety",
+      "duties",
+      "required",
+      "perform",
+      "job",
+      "s",
+      "experience",
+      "ability"
+    ],
+    "2": [
+      "rs",
+      "band",
+      "advertisement",
+      "teaching",
+      "ph",
+      "academic",
+      "bombay",
+      "indian",
+      "institute",
+      "m"
+    ],
+    "3": [
+      "doctorate",
+      "profile",
+      "specialization",
+      "description",
+      "ppt",
+      "photo",
+      "send",
+      "download",
+      "ug",
+      "role"
+    ],
+    "4": [
+      "care",
+      "patient",
+      "patients",
+      "nursing",
+      "nurse",
+      "healthcare",
+      "health",
+      "clinical",
+      "medical",
+      "rn"
+    ],
+    "5": [
+      "project",
+      "management",
+      "experience",
+      "business",
+      "team",
+      "skills",
+      "projects",
+      "work",
+      "s",
+      "ability"
+    ],
+    "6": [
+      "status",
+      "s",
+      "work",
+      "business",
+      "benefits",
+      "experience",
+      "gender",
+      "employment",
+      "disability",
+      "team"
+    ],
+    "7": [
+      "store",
+      "sales",
+      "customers",
+      "customer",
+      "merchandise",
+      "retail",
+      "service",
+      "associates",
+      "work",
+      "time"
+    ],
+    "8": [
+      "accounting",
+      "financial",
+      "finance",
+      "tax",
+      "reporting",
+      "accountant",
+      "statements",
+      "analysis",
+      "accounts",
+      "experience"
+    ],
+    "9": [
+      "experience",
+      "design",
+      "software",
+      "cloud",
+      "data",
+      "technical",
+      "systems",
+      "solutions",
+      "development",
+      "technologies"
+    ]
+  },
+  "representative_jobs": {
+    "0": [
+      {
+        "source": "linkedin",
+        "title": "Front Desk Receptionist",
+        "company": "Hankins Eastup Deaton Tonn Seay & Scarbourough",
+        "location": "Denton, TX",
+        "centroid_similarity": 0.3611,
+        "description_preview": "Who we are: The accounting firm of Hankins Eastup Deaton Tonn Seay & Scarborough, LLC has been serving Denton and the North Texas area since 1965. Now a part of the S|CPA Network, ..."
+      },
+      {
+        "source": "linkedin",
+        "title": "Social Media & Marketing Specialist",
+        "company": "Signet, LLC",
+        "location": "Akron, OH",
+        "centroid_similarity": 0.3545,
+        "description_preview": "Job Summary:We're looking for a sharp, creative, and collaborative Social Media & Marketing Specialist to join our growing team of marketing innovators. Signet LLC is a private inv..."
+      },
+      {
+        "source": "linkedin",
+        "title": "Inside Sales Representative",
+        "company": "Allied Modular Building Systems, Inc.",
+        "location": "Orange, CA",
+        "centroid_similarity": 0.3535,
+        "description_preview": "Inside Sales Representative Orange, CA Modular Construction continues to explode in popularity across the country. Allied Modular Building Systems is a leading provider of modular ..."
+      }
+    ],
+    "1": [
+      {
+        "source": "linkedin",
+        "title": "Fleet Maintenance Supervisor",
+        "company": "Penske Truck Leasing",
+        "location": "Topeka, KS",
+        "centroid_similarity": 0.4452,
+        "description_preview": "Position Summary: As a Penske Maintenance Supervisor you will use your excellent communication, organization, and multitasking skills to engage your diesel technicians, maintain go..."
+      },
+      {
+        "source": "linkedin",
+        "title": "Supervisor, Operations",
+        "company": "DSV - Global Transport and Logistics",
+        "location": "Hazleton, PA",
+        "centroid_similarity": 0.4424,
+        "description_preview": "DSV - Global transport and logistics In 1976, ten independent hauliers joined forces and founded DSV in Denmark. Since then, DSV has evolved to become the world's 3rd largest suppl..."
+      },
+      {
+        "source": "linkedin",
+        "title": "Associate Material Handler",
+        "company": "Simpson Strong-Tie",
+        "location": "West Chicago, IL",
+        "centroid_similarity": 0.441,
+        "description_preview": "Simpson Strong-Tie is a leader in engineered structural connectors, software, and solutions for the building industry. We maintain a reputation as a trusted manufacturer, partner, ..."
+      }
+    ],
+    "2": [
+      {
+        "source": "naukri",
+        "title": "Professor - Strategic Management",
+        "company": "Indian Institute of Technology Bombay",
+        "location": "Mumbai",
+        "centroid_similarity": 0.9357,
+        "description_preview": "Job Description Send me Jobs like this Advertisement No. I-50/2013-2014 Pay Band: PB4 (Rs.3740067000) with Academic Grade Pay of Rs.10,500/p.m. For Direct recruits, minimum pay in ..."
+      },
+      {
+        "source": "naukri",
+        "title": "Professor - Biotransformation and Toxicity Evaluation of Complex",
+        "company": "Indian Institute of Technology Bombay",
+        "location": "Mumbai",
+        "centroid_similarity": 0.9357,
+        "description_preview": "Job Description Send me Jobs like this Advertisement No. I-50/2013-2014 Pay Band: PB4 (Rs.3740067000) with Academic Grade Pay of Rs.10,500/p.m. For Direct recruits, minimum pay in ..."
+      },
+      {
+        "source": "naukri",
+        "title": "Professor - Water Resources (including MicroWatershed)",
+        "company": "Indian Institute of Technology Bombay",
+        "location": "Mumbai",
+        "centroid_similarity": 0.9357,
+        "description_preview": "Job Description Send me Jobs like this Advertisement No. I-50/2013-2014 Pay Band: PB4 (Rs.3740067000) with Academic Grade Pay of Rs.10,500/p.m. For Direct recruits, minimum pay in ..."
+      }
+    ],
+    "3": [
+      {
+        "source": "naukri",
+        "title": "Project Manager/ Sr. Project Manager",
+        "company": "Oodles Technologies Pvt Ltd",
+        "location": "Gurgaon",
+        "centroid_similarity": 0.7206,
+        "description_preview": "Job Description Send me Jobs like this Salary:INR Not a Costraint Industry: IT-Software / Software Services Functional Area: IT Software - Application Programming , Maintenance Rol..."
+      },
+      {
+        "source": "naukri",
+        "title": "Plsql Developer",
+        "company": "Unitforce technologies Pvt. Ltd.",
+        "location": "Bengaluru / Bangalore, Chennai, Hyderabad / Secunderabad",
+        "centroid_similarity": 0.6873,
+        "description_preview": "Job Description Send me Jobs like this PLSQL Developer Exp-3 to 7yrs Location - Across india,IBM Salary: Not Disclosed by Recruiter Industry: IT-Software / Software Services Functi..."
+      },
+      {
+        "source": "naukri",
+        "title": "IMS Integration Specialist",
+        "company": "Arminus Software Pvt. Ltd",
+        "location": "Delhi, Lucknow, Kolkata, Ahmedabad, Mumbai, Hyderabad / Secunderabad, Bengaluru / Bangalore",
+        "centroid_similarity": 0.6721,
+        "description_preview": "Job Description Send me Jobs like this Skills - candidates must have integration, installation experience in Nokia TAS or Nokia switch DX200/ ATCA plateform Good communication Read..."
+      }
+    ],
+    "4": [
+      {
+        "source": "linkedin",
+        "title": "HOME CARE NURSE",
+        "company": "Sparrow Health System",
+        "location": "Lansing, MI",
+        "centroid_similarity": 0.5093,
+        "description_preview": "Job Opportunity Job ID: 43341 Sparrow Home Care - Registered Nurse Part Time *Sign On Bonus and Benefit Eligible* Description: Positions Location: Lansing, MI Job Description Gener..."
+      },
+      {
+        "source": "linkedin",
+        "title": "LPN Home Health Full Time",
+        "company": "CenterWell Home Health",
+        "location": "Wetumpka, AL",
+        "centroid_similarity": 0.4852,
+        "description_preview": "Become a part of our caring community and help us put health first As a Home Health LPN, You Will Provide professional nursing services under the direction of a RN in compliance wi..."
+      },
+      {
+        "source": "linkedin",
+        "title": "Advanced Practice Provider (NP/PA) - SOM Med Pulmonary",
+        "company": "UNC Health",
+        "location": "Chapel Hill, NC",
+        "centroid_similarity": 0.4732,
+        "description_preview": "Description Become part of an inclusive organization with over 40,000 diverse employees, whose mission is to improve the health and well-being of the unique communities we serve. S..."
+      }
+    ],
+    "5": [
+      {
+        "source": "linkedin",
+        "title": "Senior Director, Drug Development, Project Management - Rare Diseases",
+        "company": "Shionogi Inc. (U.S.)",
+        "location": "Florham Park, NJ",
+        "centroid_similarity": 0.4989,
+        "description_preview": "The Senior Director of Drug Development Project Management is accountable for providing project management and drug development expertise to global project teams within the rare di..."
+      },
+      {
+        "source": "linkedin",
+        "title": "Senior Director, Corporate Business Operations",
+        "company": "CARGO Therapeutics",
+        "location": "San Carlos, CA",
+        "centroid_similarity": 0.4665,
+        "description_preview": "CARGO Therapeutics is seeking a Senior Director, Corporate Business Operations to deliver integrated thinking and aligned planning across all functions at CARGO while also ensuring..."
+      },
+      {
+        "source": "linkedin",
+        "title": "PLANT MANAGER",
+        "company": "Berry Global, Inc.",
+        "location": "Franklin, IN",
+        "centroid_similarity": 0.462,
+        "description_preview": "Overview At Berry Global Group, Inc. (NYSE: BERY), we create innovative packaging and engineered products that we believe make life better for people and the planet. We do this eve..."
+      }
+    ],
+    "6": [
+      {
+        "source": "linkedin",
+        "title": "Data Protection Senior Associate",
+        "company": "EY",
+        "location": "Cincinnati, OH",
+        "centroid_similarity": 0.4924,
+        "description_preview": "EY focuses on high-ethical standards and integrity among its employees and expects all candidates to demonstrate these qualities. At EY, you'll have the chance to build a career as..."
+      },
+      {
+        "source": "linkedin",
+        "title": "National Account Manager",
+        "company": "LocaliQ | USA TODAY NETWORK",
+        "location": "United States",
+        "centroid_similarity": 0.4882,
+        "description_preview": "Gannett Co., Inc. (NYSE: GCI) is a diversified media company with expansive reach at the national and local level dedicated to empowering and enriching communities. We seek to insp..."
+      },
+      {
+        "source": "linkedin",
+        "title": "Client Executive Manager, Tax Large",
+        "company": "Thomson Reuters",
+        "location": "Ann Arbor, MI",
+        "centroid_similarity": 0.488,
+        "description_preview": "The Client Executive Manager will lead their team of professionals towards achieving retention and upsell targets within the Tax Workflow Large segment. The CE Manager will direct ..."
+      }
+    ],
+    "7": [
+      {
+        "source": "linkedin",
+        "title": "Assistant Store Manager - Chico's",
+        "company": "Chico's FAS, Inc.",
+        "location": "Morrisville, NC",
+        "centroid_similarity": 0.4893,
+        "description_preview": "Join our chic team, dedicated to a styling and social experience that inspires women to express their individuality. Position Objective The Assistant Store Manager is responsible f..."
+      },
+      {
+        "source": "linkedin",
+        "title": "STORE MANAGER",
+        "company": "Family Dollar",
+        "location": "Anniston, AL",
+        "centroid_similarity": 0.4818,
+        "description_preview": "Store Family Dollar Family Dollar wants you to join our team of, energetic, and hard-working associates and leaders! We are seeking Full-Time Store Managers for full time opportuni..."
+      },
+      {
+        "source": "linkedin",
+        "title": "Retail, Team Lead Sales",
+        "company": "Crocs",
+        "location": "Miami, FL",
+        "centroid_similarity": 0.4787,
+        "description_preview": "Overview As a Sales Team Lead you will play a pivotal role in providing valuable experiences and world class service to our consumers every day. In this position, you will be respo..."
+      }
+    ],
+    "8": [
+      {
+        "source": "linkedin",
+        "title": "Staff Accountant",
+        "company": "Robert Half",
+        "location": "Orland Park, IL",
+        "centroid_similarity": 0.6126,
+        "description_preview": "We are seeking a detail-oriented and motivated Staff Accountant to join our team. The Staff Accountant will play a key role in supporting the finance department by assisting with v..."
+      },
+      {
+        "source": "linkedin",
+        "title": "Senior Accountant",
+        "company": "Retrofête",
+        "location": "New York, NY",
+        "centroid_similarity": 0.6029,
+        "description_preview": "Retrofete is seeking a Senior Accountant responsible for analyzing financial data, preparing reports, and providing insights to support strategic decision-making within an organiza..."
+      },
+      {
+        "source": "linkedin",
+        "title": "Senior Accountant",
+        "company": "TriSource",
+        "location": "Linthicum Heights, MD",
+        "centroid_similarity": 0.5843,
+        "description_preview": "Job Description: TriSource Staffing is currently seeking a Temporary Senior Accountant on behalf of our client, a reputable construction company based in Linthicum, MD. This positi..."
+      }
+    ],
+    "9": [
+      {
+        "source": "linkedin",
+        "title": "Lead QA Engineer",
+        "company": "BigRio",
+        "location": "Boston, MA",
+        "centroid_similarity": 0.4911,
+        "description_preview": "Job Title: Lead QA Engineer Location: RemoteDuration: 6 Months Contract to hire About BigRio:BigR.io is a technology consulting firm empowering data to drive innovation and advance..."
+      },
+      {
+        "source": "naukri",
+        "title": "Senior Software Engineer",
+        "company": "Microsoft India (R and D) Pvt Ltd",
+        "location": "Hyderabad",
+        "centroid_similarity": 0.4805,
+        "description_preview": "Job Description Send me Jobs like this This Job is eligible for the following work arrangements : Flex Time About MSIT- India Each day our world creates new technology. New devices..."
+      },
+      {
+        "source": "linkedin",
+        "title": "Application Developer - AI - Information Services",
+        "company": "RAND",
+        "location": "Los Angeles Metropolitan Area",
+        "centroid_similarity": 0.47,
+        "description_preview": "Job Type Regular Application Developer - AI - Information Services The Application Developer is a member of the Application Delivery team in RAND's Information Services department ..."
+      }
+    ]
+  },
+  "skill_gap_reports": {
+    "Data Science": {
+      "cluster_job_count": 2000,
+      "candidate_skills_detected": [
+        "accounting",
+        "angular",
+        "css",
+        "data science",
+        "deep learning",
+        "docker",
+        "flask",
+        "git",
+        "html",
+        "java",
+        "javascript",
+        "kafka",
+        "machine learning",
+        "mysql",
+        "nlp",
+        "node.js",
+        "numpy",
+        "pandas",
+        "python",
+        "scikit-learn",
+        "sql",
+        "tableau"
+      ],
+      "target_top_skills_count": 15,
+      "matched_skills": [
+        {
+          "skill": "sql",
+          "job_count": 513,
+          "job_pct": 25.65
+        },
+        {
+          "skill": "python",
+          "job_count": 456,
+          "job_pct": 22.8
+        },
+        {
+          "skill": "java",
+          "job_count": 364,
+          "job_pct": 18.2
+        },
+        {
+          "skill": "javascript",
+          "job_count": 296,
+          "job_pct": 14.8
+        }
+      ],
+      "missing_skills": [
+        {
+          "skill": "communication",
+          "job_count": 980,
+          "job_pct": 49.0
+        },
+        {
+          "skill": "agile",
+          "job_count": 446,
+          "job_pct": 22.3
+        },
+        {
+          "skill": "aws",
+          "job_count": 404,
+          "job_pct": 20.2
+        },
+        {
+          "skill": "legal",
+          "job_count": 401,
+          "job_pct": 20.05
+        },
+        {
+          "skill": "azure",
+          "job_count": 385,
+          "job_pct": 19.25
+        },
+        {
+          "skill": "networking",
+          "job_count": 315,
+          "job_pct": 15.75
+        },
+        {
+          "skill": "leadership",
+          "job_count": 291,
+          "job_pct": 14.55
+        },
+        {
+          "skill": "compliance",
+          "job_count": 253,
+          "job_pct": 12.65
+        },
+        {
+          "skill": "linux",
+          "job_count": 253,
+          "job_pct": 12.65
+        },
+        {
+          "skill": "rest api",
+          "job_count": 242,
+          "job_pct": 12.1
+        },
+        {
+          "skill": "ci/cd",
+          "job_count": 242,
+          "job_pct": 12.1
+        }
+      ],
+      "target_skill_coverage_pct": 26.7,
+      "disclaimer": "Lexical mentions matched via SKILL_LEXICON only; inferred skills are not verified competencies or formal certifications.",
+      "target_cluster": 9,
+      "target_cluster_terms": [
+        "experience",
+        "design",
+        "software",
+        "cloud",
+        "data",
+        "technical",
+        "systems",
+        "solutions"
+      ],
+      "target_cluster_centroid_sim": 0.2136,
+      "cluster_full_size": 11048
+    },
+    "Java Developer": {
+      "cluster_job_count": 2000,
+      "candidate_skills_detected": [
+        "communication",
+        "java",
+        "javascript"
+      ],
+      "target_top_skills_count": 15,
+      "matched_skills": [
+        {
+          "skill": "communication",
+          "job_count": 739,
+          "job_pct": 36.95
+        },
+        {
+          "skill": "java",
+          "job_count": 225,
+          "job_pct": 11.25
+        },
+        {
+          "skill": "javascript",
+          "job_count": 170,
+          "job_pct": 8.5
+        }
+      ],
+      "missing_skills": [
+        {
+          "skill": "sales",
+          "job_count": 482,
+          "job_pct": 24.1
+        },
+        {
+          "skill": "marketing",
+          "job_count": 359,
+          "job_pct": 17.95
+        },
+        {
+          "skill": "recruitment",
+          "job_count": 334,
+          "job_pct": 16.7
+        },
+        {
+          "skill": "business development",
+          "job_count": 330,
+          "job_pct": 16.5
+        },
+        {
+          "skill": "customer service",
+          "job_count": 218,
+          "job_pct": 10.9
+        },
+        {
+          "skill": "sql",
+          "job_count": 200,
+          "job_pct": 10.0
+        },
+        {
+          "skill": "html",
+          "job_count": 162,
+          "job_pct": 8.1
+        },
+        {
+          "skill": "healthcare",
+          "job_count": 154,
+          "job_pct": 7.7
+        },
+        {
+          "skill": "linux",
+          "job_count": 147,
+          "job_pct": 7.35
+        },
+        {
+          "skill": "networking",
+          "job_count": 134,
+          "job_pct": 6.7
+        },
+        {
+          "skill": "oracle",
+          "job_count": 123,
+          "job_pct": 6.15
+        },
+        {
+          "skill": "leadership",
+          "job_count": 119,
+          "job_pct": 5.95
+        }
+      ],
+      "target_skill_coverage_pct": 20.0,
+      "disclaimer": "Lexical mentions matched via SKILL_LEXICON only; inferred skills are not verified competencies or formal certifications.",
+      "target_cluster": 3,
+      "target_cluster_terms": [
+        "doctorate",
+        "profile",
+        "specialization",
+        "description",
+        "ppt",
+        "photo",
+        "send",
+        "download"
+      ],
+      "target_cluster_centroid_sim": 0.1394,
+      "cluster_full_size": 19932
+    },
+    "HR": {
+      "cluster_job_count": 2000,
+      "candidate_skills_detected": [],
+      "target_top_skills_count": 15,
+      "matched_skills": [],
+      "missing_skills": [
+        {
+          "skill": "communication",
+          "job_count": 739,
+          "job_pct": 36.95
+        },
+        {
+          "skill": "sales",
+          "job_count": 482,
+          "job_pct": 24.1
+        },
+        {
+          "skill": "marketing",
+          "job_count": 359,
+          "job_pct": 17.95
+        },
+        {
+          "skill": "recruitment",
+          "job_count": 334,
+          "job_pct": 16.7
+        },
+        {
+          "skill": "business development",
+          "job_count": 330,
+          "job_pct": 16.5
+        },
+        {
+          "skill": "java",
+          "job_count": 225,
+          "job_pct": 11.25
+        },
+        {
+          "skill": "customer service",
+          "job_count": 218,
+          "job_pct": 10.9
+        },
+        {
+          "skill": "sql",
+          "job_count": 200,
+          "job_pct": 10.0
+        },
+        {
+          "skill": "javascript",
+          "job_count": 170,
+          "job_pct": 8.5
+        },
+        {
+          "skill": "html",
+          "job_count": 162,
+          "job_pct": 8.1
+        },
+        {
+          "skill": "healthcare",
+          "job_count": 154,
+          "job_pct": 7.7
+        },
+        {
+          "skill": "linux",
+          "job_count": 147,
+          "job_pct": 7.35
+        },
+        {
+          "skill": "networking",
+          "job_count": 134,
+          "job_pct": 6.7
+        },
+        {
+          "skill": "oracle",
+          "job_count": 123,
+          "job_pct": 6.15
+        },
+        {
+          "skill": "leadership",
+          "job_count": 119,
+          "job_pct": 5.95
+        }
+      ],
+      "target_skill_coverage_pct": 0.0,
+      "disclaimer": "Lexical mentions matched via SKILL_LEXICON only; inferred skills are not verified competencies or formal certifications.",
+      "target_cluster": 3,
+      "target_cluster_terms": [
+        "doctorate",
+        "profile",
+        "specialization",
+        "description",
+        "ppt",
+        "photo",
+        "send",
+        "download"
+      ],
+      "target_cluster_centroid_sim": 0.083,
+      "cluster_full_size": 19932
+    }
+  },
+  "topic_modeling": {
+    "n_topics": 8,
+    "lda": {
+      "fit_seconds": 82.33,
+      "vocab_size": 14203,
+      "perplexity": 1935.71,
+      "topic_diversity": 0.7396,
+      "topics": [
+        {
+          "topic_id": 0,
+          "dominant_doc_count": 814,
+          "top_terms": [
+            "work",
+            "equipment",
+            "required",
+            "ability",
+            "job",
+            "safety",
+            "duties",
+            "perform",
+            "maintenance",
+            "experience",
+            "skills",
+            "procedures"
+          ],
+          "top_weights": [
+            4524.68,
+            3649.42,
+            3591.81,
+            2953.12,
+            2941.4,
+            2801.5,
+            2555.96,
+            2307.6,
+            2063.05,
+            1673.98,
+            1627.57,
+            1583.62
+          ]
+        },
+        {
+          "topic_id": 1,
+          "dominant_doc_count": 27,
+          "top_terms": [
+            "o",
+            "guest",
+            "hotel",
+            "guests",
+            "n",
+            "hospitality",
+            "la",
+            "y",
+            "s",
+            "en",
+            "hotels",
+            "d"
+          ],
+          "top_weights": [
+            628.37,
+            414.59,
+            380.75,
+            361.68,
+            351.56,
+            321.24,
+            306.05,
+            276.29,
+            271.99,
+            234.48,
+            176.26,
+            170.6
+          ]
+        },
+        {
+          "topic_id": 2,
+          "dominant_doc_count": 822,
+          "top_terms": [
+            "care",
+            "patient",
+            "health",
+            "medical",
+            "patients",
+            "clinical",
+            "healthcare",
+            "nursing",
+            "services",
+            "s",
+            "team",
+            "nurse"
+          ],
+          "top_weights": [
+            6487.46,
+            4259.57,
+            3730.24,
+            2819.1,
+            2766.52,
+            2182.13,
+            2172.02,
+            1904.83,
+            1395.79,
+            1369.76,
+            1248.87,
+            1246.93
+          ]
+        },
+        {
+          "topic_id": 3,
+          "dominant_doc_count": 1243,
+          "top_terms": [
+            "s",
+            "status",
+            "work",
+            "employment",
+            "benefits",
+            "experience",
+            "position",
+            "information",
+            "disability",
+            "employees",
+            "job",
+            "opportunity"
+          ],
+          "top_weights": [
+            5786.83,
+            4750.0,
+            4533.41,
+            4494.73,
+            4344.13,
+            4233.53,
+            3832.89,
+            3572.12,
+            3545.46,
+            3290.87,
+            2992.92,
+            2968.58
+          ]
+        },
+        {
+          "topic_id": 4,
+          "dominant_doc_count": 1182,
+          "top_terms": [
+            "experience",
+            "data",
+            "design",
+            "technical",
+            "engineering",
+            "project",
+            "work",
+            "systems",
+            "team",
+            "development",
+            "software",
+            "solutions"
+          ],
+          "top_weights": [
+            6443.82,
+            4351.04,
+            3800.59,
+            3313.33,
+            3303.08,
+            3228.37,
+            2687.58,
+            2686.48,
+            2664.23,
+            2496.79,
+            2350.26,
+            2314.91
+          ]
+        },
+        {
+          "topic_id": 5,
+          "dominant_doc_count": 1901,
+          "top_terms": [
+            "business",
+            "management",
+            "team",
+            "experience",
+            "skills",
+            "s",
+            "work",
+            "ability",
+            "sales",
+            "financial",
+            "client",
+            "role"
+          ],
+          "top_weights": [
+            7179.16,
+            6163.87,
+            5474.95,
+            5340.45,
+            4701.58,
+            4141.71,
+            3623.26,
+            3434.25,
+            3283.99,
+            3228.15,
+            3051.12,
+            2848.26
+          ]
+        },
+        {
+          "topic_id": 6,
+          "dominant_doc_count": 996,
+          "top_terms": [
+            "job",
+            "profile",
+            "doctorate",
+            "description",
+            "role",
+            "software",
+            "specialization",
+            "company",
+            "required",
+            "like",
+            "candidate",
+            "industry"
+          ],
+          "top_weights": [
+            2923.95,
+            2796.6,
+            2769.9,
+            2608.21,
+            2455.54,
+            2387.42,
+            1951.6,
+            1862.31,
+            1810.84,
+            1648.74,
+            1638.08,
+            1637.32
+          ]
+        },
+        {
+          "topic_id": 7,
+          "dominant_doc_count": 1015,
+          "top_terms": [
+            "customer",
+            "work",
+            "customers",
+            "s",
+            "team",
+            "sales",
+            "store",
+            "company",
+            "service",
+            "time",
+            "experience",
+            "benefits"
+          ],
+          "top_weights": [
+            4814.07,
+            3736.5,
+            3584.34,
+            3551.45,
+            3526.21,
+            3465.41,
+            3136.13,
+            3014.48,
+            2991.68,
+            2784.43,
+            2526.79,
+            1881.86
+          ]
+        }
+      ]
+    },
+    "nmf": {
+      "fit_seconds": 1.77,
+      "vocab_size": 14203,
+      "reconstruction_error": 83.91,
+      "topic_diversity": 0.9688,
+      "topics": [
+        {
+          "topic_id": 0,
+          "dominant_doc_count": 648,
+          "top_terms": [
+            "sales",
+            "marketing",
+            "business",
+            "customer",
+            "market",
+            "relationships",
+            "product",
+            "growth",
+            "new",
+            "customers",
+            "team",
+            "strategies"
+          ],
+          "top_weights": [
+            0.9987,
+            0.6815,
+            0.6476,
+            0.4387,
+            0.4143,
+            0.4076,
+            0.3654,
+            0.3511,
+            0.3505,
+            0.3431,
+            0.3408,
+            0.3389
+          ]
+        },
+        {
+          "topic_id": 1,
+          "dominant_doc_count": 1076,
+          "top_terms": [
+            "doctorate",
+            "profile",
+            "specialization",
+            "description",
+            "ppt",
+            "send",
+            "photo",
+            "download",
+            "ug",
+            "jobs",
+            "pg",
+            "view"
+          ],
+          "top_weights": [
+            1.0656,
+            0.9936,
+            0.8027,
+            0.6171,
+            0.5947,
+            0.5946,
+            0.5925,
+            0.5906,
+            0.5706,
+            0.5652,
+            0.5599,
+            0.5565
+          ]
+        },
+        {
+          "topic_id": 2,
+          "dominant_doc_count": 734,
+          "top_terms": [
+            "care",
+            "patient",
+            "patients",
+            "nursing",
+            "nurse",
+            "healthcare",
+            "clinical",
+            "rn",
+            "registered",
+            "health",
+            "physician",
+            "practice"
+          ],
+          "top_weights": [
+            0.8454,
+            0.8273,
+            0.7676,
+            0.7398,
+            0.5778,
+            0.4663,
+            0.4406,
+            0.3839,
+            0.3793,
+            0.3704,
+            0.3248,
+            0.3182
+          ]
+        },
+        {
+          "topic_id": 3,
+          "dominant_doc_count": 1312,
+          "top_terms": [
+            "accounting",
+            "management",
+            "project",
+            "financial",
+            "compliance",
+            "projects",
+            "related",
+            "reporting",
+            "reports",
+            "skills",
+            "finance",
+            "ensure"
+          ],
+          "top_weights": [
+            0.4568,
+            0.427,
+            0.402,
+            0.3986,
+            0.3365,
+            0.3293,
+            0.2935,
+            0.2934,
+            0.2931,
+            0.2917,
+            0.2879,
+            0.2877
+          ]
+        },
+        {
+          "topic_id": 4,
+          "dominant_doc_count": 1188,
+          "top_terms": [
+            "store",
+            "equipment",
+            "customer",
+            "duties",
+            "safety",
+            "customers",
+            "perform",
+            "lift",
+            "service",
+            "ability",
+            "able",
+            "physical"
+          ],
+          "top_weights": [
+            0.4335,
+            0.413,
+            0.3548,
+            0.3543,
+            0.3395,
+            0.3153,
+            0.3134,
+            0.3065,
+            0.3028,
+            0.2682,
+            0.266,
+            0.2558
+          ]
+        },
+        {
+          "topic_id": 5,
+          "dominant_doc_count": 1007,
+          "top_terms": [
+            "design",
+            "software",
+            "technical",
+            "engineering",
+            "experience",
+            "technologies",
+            "systems",
+            "solutions",
+            "programming",
+            "data",
+            "development",
+            "engineer"
+          ],
+          "top_weights": [
+            0.6429,
+            0.5895,
+            0.4598,
+            0.4535,
+            0.384,
+            0.3759,
+            0.3735,
+            0.3682,
+            0.364,
+            0.3617,
+            0.354,
+            0.3522
+          ]
+        },
+        {
+          "topic_id": 6,
+          "dominant_doc_count": 673,
+          "top_terms": [
+            "status",
+            "gender",
+            "protected",
+            "employment",
+            "sexual",
+            "race",
+            "origin",
+            "national",
+            "religion",
+            "veteran",
+            "disability",
+            "identity"
+          ],
+          "top_weights": [
+            0.7465,
+            0.624,
+            0.5899,
+            0.5348,
+            0.5123,
+            0.5085,
+            0.5077,
+            0.5045,
+            0.4943,
+            0.4913,
+            0.489,
+            0.4872
+          ]
+        },
+        {
+          "topic_id": 7,
+          "dominant_doc_count": 1362,
+          "top_terms": [
+            "benefits",
+            "paid",
+            "insurance",
+            "life",
+            "career",
+            "dental",
+            "k",
+            "time",
+            "pay",
+            "vision",
+            "ll",
+            "health"
+          ],
+          "top_weights": [
+            0.4803,
+            0.4745,
+            0.3848,
+            0.3512,
+            0.3445,
+            0.3277,
+            0.3275,
+            0.3258,
+            0.2784,
+            0.2687,
+            0.2679,
+            0.2656
+          ]
+        }
+      ]
+    }
+  },
+  "figures": [
+    "reports/figures/14_clustering_elbow_silhouette.png",
+    "reports/figures/15_clustering_pca_comparison.png",
+    "reports/figures/16_clustering_tsne_comparison.png",
+    "reports/figures/17_cluster_source_distribution.png",
+    "reports/figures/18_skill_gap_sample_reports.png",
+    "reports/figures/19_topic_modeling_lda_vs_nmf.png"
+  ],
+  "limitations": [
+    "Hierarchical clustering (Ward), t-SNE, and pairwise Silhouette ran on stratified sub-samples (n=2,500) because full 140,927x140,927 distance matrices exceed practical memory.",
+    "TF-IDF + bag-of-words clustering captures lexical overlap and can partially separate LinkedIn corporate boilerplate from shorter Naukri listings.",
+    "Lexicon-based skill extraction (SKILL_LEXICON) detects exact text mentions only; it cannot verify candidate proficiency or catch unlisted synonyms/emerging tools.",
+    "LDA perplexity and NMF reconstruction error measure different objectives and are not directly comparable numbers — inspect topic diversity and top-term interpretability alongside them."
+  ]
+}

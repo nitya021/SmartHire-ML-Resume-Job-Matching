@@ -1,0 +1,1552 @@
+{
+  "resume_dataset": {
+    "path": "data/raw/resume_dataset/UpdatedResumeDataSet.csv",
+    "file_size_mb": 2.96,
+    "encoding_used": "utf-8",
+    "load_seconds": 0.07,
+    "memory_usage_mb": 5.66,
+    "rows": 962,
+    "columns": 2,
+    "duplicate_rows_exact": 796,
+    "duplicate_rows_pct": 82.74,
+    "schema": [
+      {
+        "column": "Category",
+        "dtype": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "blank_string_count": 0,
+        "unique_non_null": 25
+      },
+      {
+        "column": "Resume",
+        "dtype": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "blank_string_count": 0,
+        "unique_non_null": 166
+      }
+    ],
+    "category_count": 25,
+    "category_distribution": [
+      {
+        "category": "Java Developer",
+        "count": 84
+      },
+      {
+        "category": "Testing",
+        "count": 70
+      },
+      {
+        "category": "DevOps Engineer",
+        "count": 55
+      },
+      {
+        "category": "Python Developer",
+        "count": 48
+      },
+      {
+        "category": "Web Designing",
+        "count": 45
+      },
+      {
+        "category": "HR",
+        "count": 44
+      },
+      {
+        "category": "Hadoop",
+        "count": 42
+      },
+      {
+        "category": "Sales",
+        "count": 40
+      },
+      {
+        "category": "Data Science",
+        "count": 40
+      },
+      {
+        "category": "Mechanical Engineer",
+        "count": 40
+      },
+      {
+        "category": "ETL Developer",
+        "count": 40
+      },
+      {
+        "category": "Blockchain",
+        "count": 40
+      },
+      {
+        "category": "Operations Manager",
+        "count": 40
+      },
+      {
+        "category": "Arts",
+        "count": 36
+      },
+      {
+        "category": "Database",
+        "count": 33
+      },
+      {
+        "category": "Health and fitness",
+        "count": 30
+      },
+      {
+        "category": "PMO",
+        "count": 30
+      },
+      {
+        "category": "Electrical Engineering",
+        "count": 30
+      },
+      {
+        "category": "Business Analyst",
+        "count": 28
+      },
+      {
+        "category": "DotNet Developer",
+        "count": 28
+      },
+      {
+        "category": "Automation Testing",
+        "count": 26
+      },
+      {
+        "category": "Network Security Engineer",
+        "count": 25
+      },
+      {
+        "category": "Civil Engineer",
+        "count": 24
+      },
+      {
+        "category": "SAP Developer",
+        "count": 24
+      },
+      {
+        "category": "Advocate",
+        "count": 20
+      }
+    ],
+    "per_category_uniqueness": [
+      {
+        "Category": "Java Developer",
+        "total": 84,
+        "unique": 13,
+        "duplicates": 71
+      },
+      {
+        "Category": "Testing",
+        "total": 70,
+        "unique": 7,
+        "duplicates": 63
+      },
+      {
+        "Category": "DevOps Engineer",
+        "total": 55,
+        "unique": 7,
+        "duplicates": 48
+      },
+      {
+        "Category": "Python Developer",
+        "total": 48,
+        "unique": 6,
+        "duplicates": 42
+      },
+      {
+        "Category": "Web Designing",
+        "total": 45,
+        "unique": 4,
+        "duplicates": 41
+      },
+      {
+        "Category": "HR",
+        "total": 44,
+        "unique": 10,
+        "duplicates": 34
+      },
+      {
+        "Category": "Hadoop",
+        "total": 42,
+        "unique": 7,
+        "duplicates": 35
+      },
+      {
+        "Category": "Data Science",
+        "total": 40,
+        "unique": 10,
+        "duplicates": 30
+      },
+      {
+        "Category": "Blockchain",
+        "total": 40,
+        "unique": 5,
+        "duplicates": 35
+      },
+      {
+        "Category": "Sales",
+        "total": 40,
+        "unique": 5,
+        "duplicates": 35
+      },
+      {
+        "Category": "Operations Manager",
+        "total": 40,
+        "unique": 4,
+        "duplicates": 36
+      },
+      {
+        "Category": "Mechanical Engineer",
+        "total": 40,
+        "unique": 5,
+        "duplicates": 35
+      },
+      {
+        "Category": "ETL Developer",
+        "total": 40,
+        "unique": 5,
+        "duplicates": 35
+      },
+      {
+        "Category": "Arts",
+        "total": 36,
+        "unique": 6,
+        "duplicates": 30
+      },
+      {
+        "Category": "Database",
+        "total": 33,
+        "unique": 11,
+        "duplicates": 22
+      },
+      {
+        "Category": "Electrical Engineering",
+        "total": 30,
+        "unique": 5,
+        "duplicates": 25
+      },
+      {
+        "Category": "Health and fitness",
+        "total": 30,
+        "unique": 6,
+        "duplicates": 24
+      },
+      {
+        "Category": "PMO",
+        "total": 30,
+        "unique": 3,
+        "duplicates": 27
+      },
+      {
+        "Category": "DotNet Developer",
+        "total": 28,
+        "unique": 7,
+        "duplicates": 21
+      },
+      {
+        "Category": "Business Analyst",
+        "total": 28,
+        "unique": 6,
+        "duplicates": 22
+      },
+      {
+        "Category": "Automation Testing",
+        "total": 26,
+        "unique": 7,
+        "duplicates": 19
+      },
+      {
+        "Category": "Network Security Engineer",
+        "total": 25,
+        "unique": 5,
+        "duplicates": 20
+      },
+      {
+        "Category": "Civil Engineer",
+        "total": 24,
+        "unique": 6,
+        "duplicates": 18
+      },
+      {
+        "Category": "SAP Developer",
+        "total": 24,
+        "unique": 6,
+        "duplicates": 18
+      },
+      {
+        "Category": "Advocate",
+        "total": 20,
+        "unique": 10,
+        "duplicates": 10
+      }
+    ],
+    "resume_text_stats": {
+      "unique_exact_resumes": 166,
+      "duplicate_resume_texts_exact": 796,
+      "duplicate_resume_texts_normalized": 796,
+      "resumes_with_multiple_categories": 0,
+      "text_quality": {
+        "non_null_count": 962,
+        "whitespace_only_count": 0,
+        "char_len_min": 142,
+        "char_len_median": 2355.0,
+        "char_len_mean": 3160.4,
+        "char_len_p95": 8527.0,
+        "char_len_max": 14816,
+        "word_count_min": 19,
+        "word_count_median": 329.0,
+        "word_count_max": 2209,
+        "sample_size_for_regex": 962,
+        "html_tag_rows_pct": 0.42,
+        "url_rows_pct": 2.91,
+        "non_ascii_rows_pct": 76.61,
+        "mojibake_or_replacement_rows_pct": 3.64
+      }
+    }
+  },
+  "naukri_dataset": {
+    "path": "data/raw/naukri_jobs/naukri_com-job_sample.csv",
+    "file_size_mb": 49.84,
+    "encoding_used": "utf-8",
+    "load_seconds": 1.34,
+    "memory_usage_mb": 64.23,
+    "rows": 22000,
+    "columns": 14,
+    "duplicate_rows_exact": 0,
+    "duplicate_rows_pct": 0.0,
+    "schema": [
+      {
+        "column": "company",
+        "dtype": "object",
+        "missing_count": 4,
+        "missing_pct": 0.02,
+        "blank_string_count": 0,
+        "unique_non_null": 8469
+      },
+      {
+        "column": "education",
+        "dtype": "object",
+        "missing_count": 1996,
+        "missing_pct": 9.07,
+        "blank_string_count": 0,
+        "unique_non_null": 2355
+      },
+      {
+        "column": "experience",
+        "dtype": "object",
+        "missing_count": 4,
+        "missing_pct": 0.02,
+        "blank_string_count": 0,
+        "unique_non_null": 147
+      },
+      {
+        "column": "industry",
+        "dtype": "object",
+        "missing_count": 5,
+        "missing_pct": 0.02,
+        "blank_string_count": 0,
+        "unique_non_null": 63
+      },
+      {
+        "column": "jobdescription",
+        "dtype": "object",
+        "missing_count": 4,
+        "missing_pct": 0.02,
+        "blank_string_count": 0,
+        "unique_non_null": 21063
+      },
+      {
+        "column": "jobid",
+        "dtype": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "blank_string_count": 0,
+        "unique_non_null": 21910
+      },
+      {
+        "column": "joblocation_address",
+        "dtype": "object",
+        "missing_count": 501,
+        "missing_pct": 2.28,
+        "blank_string_count": 0,
+        "unique_non_null": 2329
+      },
+      {
+        "column": "jobtitle",
+        "dtype": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "blank_string_count": 0,
+        "unique_non_null": 17564
+      },
+      {
+        "column": "numberofpositions",
+        "dtype": "float64",
+        "missing_count": 17536,
+        "missing_pct": 79.71,
+        "blank_string_count": 0,
+        "unique_non_null": 84
+      },
+      {
+        "column": "payrate",
+        "dtype": "object",
+        "missing_count": 97,
+        "missing_pct": 0.44,
+        "blank_string_count": 0,
+        "unique_non_null": 1848
+      },
+      {
+        "column": "postdate",
+        "dtype": "object",
+        "missing_count": 23,
+        "missing_pct": 0.1,
+        "blank_string_count": 0,
+        "unique_non_null": 4203
+      },
+      {
+        "column": "site_name",
+        "dtype": "object",
+        "missing_count": 18013,
+        "missing_pct": 81.88,
+        "blank_string_count": 0,
+        "unique_non_null": 1
+      },
+      {
+        "column": "skills",
+        "dtype": "object",
+        "missing_count": 528,
+        "missing_pct": 2.4,
+        "blank_string_count": 0,
+        "unique_non_null": 45
+      },
+      {
+        "column": "uniq_id",
+        "dtype": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "blank_string_count": 0,
+        "unique_non_null": 22000
+      }
+    ],
+    "key_duplicates": {
+      "uniq_id_duplicates": 0,
+      "jobid_duplicates": 90,
+      "title_company_desc_duplicates": 148,
+      "jobdescription_duplicates": 936
+    },
+    "field_inspection": {
+      "jobtitle": {
+        "unique": 17564,
+        "top_10": [
+          {
+            "value": "Business Development Executive",
+            "count": 93
+          },
+          {
+            "value": "Business Development Manager",
+            "count": 92
+          },
+          {
+            "value": "Software Engineer",
+            "count": 81
+          },
+          {
+            "value": "Project Manager",
+            "count": 67
+          },
+          {
+            "value": "Android Developer",
+            "count": 65
+          },
+          {
+            "value": "Web Designer",
+            "count": 61
+          },
+          {
+            "value": "Content Writer",
+            "count": 59
+          },
+          {
+            "value": "Senior Software Engineer",
+            "count": 58
+          },
+          {
+            "value": "Sales Executive",
+            "count": 56
+          },
+          {
+            "value": "PHP Developer",
+            "count": 54
+          }
+        ]
+      },
+      "company": {
+        "unique": 8469,
+        "top_10": [
+          {
+            "value": "Indian Institute of Technology Bombay",
+            "count": 403
+          },
+          {
+            "value": "Confidential",
+            "count": 393
+          },
+          {
+            "value": "National Institute of Industrial Engineering",
+            "count": 185
+          },
+          {
+            "value": "Oracle India Pvt. Ltd.",
+            "count": 151
+          },
+          {
+            "value": "JPMorgan Chase",
+            "count": 135
+          },
+          {
+            "value": "Godrej Industries Ltd",
+            "count": 125
+          },
+          {
+            "value": "Unitforce technologies Pvt. Ltd.",
+            "count": 100
+          },
+          {
+            "value": "Capgemini",
+            "count": 98
+          },
+          {
+            "value": "HCL Technologies",
+            "count": 95
+          },
+          {
+            "value": "Axis Jobs",
+            "count": 92
+          }
+        ]
+      },
+      "experience": {
+        "unique": 147,
+        "standard_range_pattern_count": 21884,
+        "standard_range_pattern_pct": 99.49,
+        "non_standard_examples": {
+          "Not Mentioned": 111,
+          "3 - -1 yrs": 1
+        },
+        "top_10": [
+          {
+            "value": "2 - 7 yrs",
+            "count": 1712
+          },
+          {
+            "value": "2 - 5 yrs",
+            "count": 1231
+          },
+          {
+            "value": "3 - 8 yrs",
+            "count": 1192
+          },
+          {
+            "value": "3 - 5 yrs",
+            "count": 1181
+          },
+          {
+            "value": "5 - 10 yrs",
+            "count": 1084
+          },
+          {
+            "value": "1 - 3 yrs",
+            "count": 755
+          },
+          {
+            "value": "2 - 4 yrs",
+            "count": 729
+          },
+          {
+            "value": "4 - 9 yrs",
+            "count": 715
+          },
+          {
+            "value": "0 - 5 yrs",
+            "count": 654
+          },
+          {
+            "value": "3 - 6 yrs",
+            "count": 613
+          }
+        ]
+      },
+      "skills": {
+        "unique": 45,
+        "contains_pipe_pct": 0.0,
+        "contains_comma_pct": 0.0,
+        "contains_hyphen_sep_pct": 41.78,
+        "top_10": [
+          {
+            "value": "IT Software - Application Programming",
+            "count": 5989
+          },
+          {
+            "value": "Sales",
+            "count": 2893
+          },
+          {
+            "value": "ITES",
+            "count": 1640
+          },
+          {
+            "value": "Teaching",
+            "count": 1091
+          },
+          {
+            "value": "HR",
+            "count": 928
+          },
+          {
+            "value": "Marketing",
+            "count": 868
+          },
+          {
+            "value": "Accounts",
+            "count": 860
+          },
+          {
+            "value": "Production",
+            "count": 667
+          },
+          {
+            "value": "Medical",
+            "count": 418
+          },
+          {
+            "value": "Financial Services",
+            "count": 413
+          }
+        ],
+        "sample_5": [
+          "ITES",
+          "Marketing",
+          "IT Software - Application Programming",
+          "Accounts",
+          "IT Software - Application Programming"
+        ]
+      },
+      "jobdescription": {
+        "non_null_count": 21996,
+        "whitespace_only_count": 0,
+        "char_len_min": 53,
+        "char_len_median": 1619.0,
+        "char_len_mean": 1992.1,
+        "char_len_p95": 4367.0,
+        "char_len_max": 22089,
+        "word_count_min": 8,
+        "word_count_median": 224.5,
+        "word_count_max": 3160,
+        "sample_size_for_regex": 21996,
+        "html_tag_rows_pct": 0.22,
+        "url_rows_pct": 12.5,
+        "non_ascii_rows_pct": 100.0,
+        "mojibake_or_replacement_rows_pct": 0.55
+      },
+      "payrate": {
+        "unique": 1848,
+        "not_disclosed_count": 15849,
+        "not_disclosed_pct_of_non_null": 72.36,
+        "contains_digits_excl_undisclosed_count": 5262,
+        "contains_digits_excl_undisclosed_pct": 24.02,
+        "top_10": [
+          {
+            "value": "Not Disclosed by Recruiter",
+            "count": 15849
+          },
+          {
+            "value": "Pay Band: PB4 (Rs.3740067000) with Academic Grade Pay of Rs.10,500/p.m.",
+            "count": 121
+          },
+          {
+            "value": "Pay Band: PB4 (Rs.3740067000) with Academic Grade Pay of Rs.9,500/p.m.",
+            "count": 116
+          },
+          {
+            "value": "Best in the Industry",
+            "count": 87
+          },
+          {
+            "value": "Pay Band: PB3 (Rs.15600-39100) with Academic Grade Pay of Rs.8,000/p. m.",
+            "count": 84
+          },
+          {
+            "value": "2,00,000 - 4,00,000 P.A",
+            "count": 66
+          },
+          {
+            "value": "Pay Scale: PB-3 (Rs.I5600-39100) with AGP of Rs.8000/- p.m.",
+            "count": 63
+          },
+          {
+            "value": "3,00,000 - 8,00,000 P.A",
+            "count": 62
+          },
+          {
+            "value": "Best in Industry",
+            "count": 61
+          },
+          {
+            "value": "1,00,000 - 3,00,000 P.A",
+            "count": 58
+          }
+        ]
+      },
+      "joblocation_address": {
+        "unique": 2329,
+        "multi_location_comma_count": 7616,
+        "multi_location_comma_pct": 35.42,
+        "top_10": [
+          {
+            "value": "Bengaluru/Bangalore",
+            "count": 3775
+          },
+          {
+            "value": "Mumbai",
+            "count": 2348
+          },
+          {
+            "value": "Bengaluru",
+            "count": 1453
+          },
+          {
+            "value": "Hyderabad / Secunderabad",
+            "count": 1246
+          },
+          {
+            "value": "Chennai",
+            "count": 1204
+          },
+          {
+            "value": "Hyderabad",
+            "count": 936
+          },
+          {
+            "value": "Noida",
+            "count": 775
+          },
+          {
+            "value": "Delhi",
+            "count": 763
+          },
+          {
+            "value": "Gurgaon",
+            "count": 743
+          },
+          {
+            "value": "Mumbai , Mumbai",
+            "count": 514
+          }
+        ]
+      },
+      "postdate": {
+        "parseable_count": 21977,
+        "unparseable_non_null_count": 0,
+        "min_date": "2015-01-24 19:48:31+00:00",
+        "max_date": "2017-01-11 21:00:00+00:00"
+      },
+      "education": {
+        "unique": 2355,
+        "top_5": [
+          {
+            "value": "UG: Any Graduate - Any Specialization, Graduation Not Required PG:Any Postgraduate - Any Specialization, Post Graduation Not Required Doctorate:Any Doctorate - Any Specialization, Doctorate Not Required",
+            "count": 2015
+          },
+          {
+            "value": "UG: B.Tech/B.E. PG:M.Tech Doctorate:Any Doctorate - Any Specialization, Doctorate Not Required",
+            "count": 1607
+          },
+          {
+            "value": "UG: B.Tech/B.E. PG:Post Graduation Not Required Doctorate:Any Doctorate - Any Specialization, Doctorate Not Required",
+            "count": 1513
+          },
+          {
+            "value": "UG: Any Graduate - Any Specialization PG:Any Postgraduate - Any Specialization Doctorate:Any Doctorate - Any Specialization, Doctorate Not Required",
+            "count": 1355
+          },
+          {
+            "value": "UG: Any Graduate PG:Any Postgraduate Doctorate:Any Doctorate - Any Specialization, Doctorate Not Required",
+            "count": 1248
+          }
+        ]
+      },
+      "industry": {
+        "unique": 63,
+        "top_10": [
+          {
+            "value": "IT-Software / Software Services",
+            "count": 9216
+          },
+          {
+            "value": "Education / Teaching / Training",
+            "count": 1322
+          },
+          {
+            "value": "BPO / Call Centre / ITES",
+            "count": 1254
+          },
+          {
+            "value": "Banking / Financial Services / Broking",
+            "count": 1238
+          },
+          {
+            "value": "Recruitment / Staffing",
+            "count": 1129
+          },
+          {
+            "value": "Internet / Ecommerce",
+            "count": 738
+          },
+          {
+            "value": "Pharma / Biotech / Clinical Research",
+            "count": 525
+          },
+          {
+            "value": "Medical / Healthcare / Hospitals",
+            "count": 495
+          },
+          {
+            "value": "Automobile / Auto Anciliary / Auto Components",
+            "count": 478
+          },
+          {
+            "value": "Construction / Engineering / Cement / Metals",
+            "count": 449
+          }
+        ]
+      },
+      "site_name_sample": [
+        "www.naukri.com"
+      ]
+    }
+  },
+  "linkedin_dataset": {
+    "path": "data/raw/linkedin_jobs/postings.csv",
+    "file_size_mb": 492.9,
+    "encoding_used": "utf-8",
+    "load_seconds": 29.77,
+    "memory_usage_mb": 928.2,
+    "rows": 123849,
+    "columns": 31,
+    "duplicate_rows_exact": 0,
+    "duplicate_rows_pct": 0.0,
+    "schema": [
+      {
+        "column": "job_id",
+        "dtype": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "blank_string_count": 0,
+        "unique_non_null": 123849
+      },
+      {
+        "column": "company_name",
+        "dtype": "object",
+        "missing_count": 1719,
+        "missing_pct": 1.39,
+        "blank_string_count": 0,
+        "unique_non_null": 24428
+      },
+      {
+        "column": "title",
+        "dtype": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "blank_string_count": 0,
+        "unique_non_null": 72521
+      },
+      {
+        "column": "description",
+        "dtype": "object",
+        "missing_count": 7,
+        "missing_pct": 0.01,
+        "blank_string_count": 0,
+        "unique_non_null": 107827
+      },
+      {
+        "column": "max_salary",
+        "dtype": "float64",
+        "missing_count": 94056,
+        "missing_pct": 75.94,
+        "blank_string_count": 0,
+        "unique_non_null": 5321
+      },
+      {
+        "column": "pay_period",
+        "dtype": "object",
+        "missing_count": 87776,
+        "missing_pct": 70.87,
+        "blank_string_count": 0,
+        "unique_non_null": 5
+      },
+      {
+        "column": "location",
+        "dtype": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "blank_string_count": 0,
+        "unique_non_null": 8526
+      },
+      {
+        "column": "company_id",
+        "dtype": "float64",
+        "missing_count": 1717,
+        "missing_pct": 1.39,
+        "blank_string_count": 0,
+        "unique_non_null": 24474
+      },
+      {
+        "column": "views",
+        "dtype": "float64",
+        "missing_count": 1689,
+        "missing_pct": 1.36,
+        "blank_string_count": 0,
+        "unique_non_null": 684
+      },
+      {
+        "column": "med_salary",
+        "dtype": "float64",
+        "missing_count": 117569,
+        "missing_pct": 94.93,
+        "blank_string_count": 0,
+        "unique_non_null": 1417
+      },
+      {
+        "column": "min_salary",
+        "dtype": "float64",
+        "missing_count": 94056,
+        "missing_pct": 75.94,
+        "blank_string_count": 0,
+        "unique_non_null": 4612
+      },
+      {
+        "column": "formatted_work_type",
+        "dtype": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "blank_string_count": 0,
+        "unique_non_null": 7
+      },
+      {
+        "column": "applies",
+        "dtype": "float64",
+        "missing_count": 100529,
+        "missing_pct": 81.17,
+        "blank_string_count": 0,
+        "unique_non_null": 274
+      },
+      {
+        "column": "original_listed_time",
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "blank_string_count": 0,
+        "unique_non_null": 65036
+      },
+      {
+        "column": "remote_allowed",
+        "dtype": "float64",
+        "missing_count": 108603,
+        "missing_pct": 87.69,
+        "blank_string_count": 0,
+        "unique_non_null": 1
+      },
+      {
+        "column": "job_posting_url",
+        "dtype": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "blank_string_count": 0,
+        "unique_non_null": 123849
+      },
+      {
+        "column": "application_url",
+        "dtype": "object",
+        "missing_count": 36665,
+        "missing_pct": 29.6,
+        "blank_string_count": 0,
+        "unique_non_null": 84800
+      },
+      {
+        "column": "application_type",
+        "dtype": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "blank_string_count": 0,
+        "unique_non_null": 4
+      },
+      {
+        "column": "expiry",
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "blank_string_count": 0,
+        "unique_non_null": 54851
+      },
+      {
+        "column": "closed_time",
+        "dtype": "float64",
+        "missing_count": 122776,
+        "missing_pct": 99.13,
+        "blank_string_count": 0,
+        "unique_non_null": 698
+      },
+      {
+        "column": "formatted_experience_level",
+        "dtype": "object",
+        "missing_count": 29409,
+        "missing_pct": 23.75,
+        "blank_string_count": 0,
+        "unique_non_null": 6
+      },
+      {
+        "column": "skills_desc",
+        "dtype": "object",
+        "missing_count": 121410,
+        "missing_pct": 98.03,
+        "blank_string_count": 0,
+        "unique_non_null": 2212
+      },
+      {
+        "column": "listed_time",
+        "dtype": "float64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "blank_string_count": 0,
+        "unique_non_null": 53231
+      },
+      {
+        "column": "posting_domain",
+        "dtype": "object",
+        "missing_count": 39968,
+        "missing_pct": 32.27,
+        "blank_string_count": 0,
+        "unique_non_null": 4443
+      },
+      {
+        "column": "sponsored",
+        "dtype": "int64",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "blank_string_count": 0,
+        "unique_non_null": 1
+      },
+      {
+        "column": "work_type",
+        "dtype": "object",
+        "missing_count": 0,
+        "missing_pct": 0.0,
+        "blank_string_count": 0,
+        "unique_non_null": 7
+      },
+      {
+        "column": "currency",
+        "dtype": "object",
+        "missing_count": 87776,
+        "missing_pct": 70.87,
+        "blank_string_count": 0,
+        "unique_non_null": 6
+      },
+      {
+        "column": "compensation_type",
+        "dtype": "object",
+        "missing_count": 87776,
+        "missing_pct": 70.87,
+        "blank_string_count": 0,
+        "unique_non_null": 1
+      },
+      {
+        "column": "normalized_salary",
+        "dtype": "float64",
+        "missing_count": 87776,
+        "missing_pct": 70.87,
+        "blank_string_count": 0,
+        "unique_non_null": 7259
+      },
+      {
+        "column": "zip_code",
+        "dtype": "float64",
+        "missing_count": 20872,
+        "missing_pct": 16.85,
+        "blank_string_count": 0,
+        "unique_non_null": 6989
+      },
+      {
+        "column": "fips",
+        "dtype": "float64",
+        "missing_count": 27415,
+        "missing_pct": 22.14,
+        "blank_string_count": 0,
+        "unique_non_null": 2270
+      }
+    ],
+    "key_duplicates": {
+      "job_id_duplicates": 0,
+      "title_company_desc_duplicates": 12650,
+      "description_duplicates": 16021
+    },
+    "field_inspection": {
+      "title": {
+        "unique": 72521,
+        "top_10": [
+          {
+            "value": "Sales Manager",
+            "count": 673
+          },
+          {
+            "value": "Customer Service Representative",
+            "count": 373
+          },
+          {
+            "value": "Project Manager",
+            "count": 354
+          },
+          {
+            "value": "Administrative Assistant",
+            "count": 254
+          },
+          {
+            "value": "Senior Accountant",
+            "count": 238
+          },
+          {
+            "value": "Executive Assistant",
+            "count": 228
+          },
+          {
+            "value": "Salesperson",
+            "count": 211
+          },
+          {
+            "value": "Registered Nurse",
+            "count": 210
+          },
+          {
+            "value": "Receptionist",
+            "count": 204
+          },
+          {
+            "value": "Staff Accountant",
+            "count": 200
+          }
+        ]
+      },
+      "company_name": {
+        "unique": 24428,
+        "top_10": [
+          {
+            "value": "Liberty Healthcare and Rehabilitation Services",
+            "count": 1108
+          },
+          {
+            "value": "The Job Network",
+            "count": 1003
+          },
+          {
+            "value": "J. Galt",
+            "count": 604
+          },
+          {
+            "value": "TEKsystems",
+            "count": 529
+          },
+          {
+            "value": "Lowe's Companies, Inc.",
+            "count": 527
+          },
+          {
+            "value": "Ingersoll Rand",
+            "count": 517
+          },
+          {
+            "value": "Capital One",
+            "count": 496
+          },
+          {
+            "value": "Cogent Communications",
+            "count": 476
+          },
+          {
+            "value": "Insight Global",
+            "count": 418
+          },
+          {
+            "value": "Dice",
+            "count": 415
+          }
+        ]
+      },
+      "formatted_experience_level": {
+        "unique": 6,
+        "distribution": [
+          {
+            "value": "Mid-Senior level",
+            "count": 41489
+          },
+          {
+            "value": "Entry level",
+            "count": 36708
+          },
+          {
+            "value": "Associate",
+            "count": 9826
+          },
+          {
+            "value": "Director",
+            "count": 3746
+          },
+          {
+            "value": "Internship",
+            "count": 1449
+          },
+          {
+            "value": "Executive",
+            "count": 1222
+          }
+        ]
+      },
+      "skills_desc": {
+        "non_null_count": 2439,
+        "missing_pct": 98.03,
+        "text_quality": {
+          "non_null_count": 2439,
+          "whitespace_only_count": 0,
+          "char_len_min": 3,
+          "char_len_median": 33.0,
+          "char_len_mean": 204.9,
+          "char_len_p95": 1266.3999999999987,
+          "char_len_max": 3602,
+          "word_count_min": 1,
+          "word_count_median": 1.0,
+          "word_count_max": 529,
+          "sample_size_for_regex": 2439,
+          "html_tag_rows_pct": 0.0,
+          "url_rows_pct": 0.9,
+          "non_ascii_rows_pct": 3.53,
+          "mojibake_or_replacement_rows_pct": 0.0
+        },
+        "sample_3": [
+          "Requirements: \n\nWe are seeking a College or Graduate Student (can also be completed with school) with a focus in Planning, Architecture, Real Estate Development or Management or General Business. Must",
+          "We are currently accepting resumes for FOH - Asisstant Restaurant Management with a strong focus on delivering high quality customer service. Prefer 1 to 3 years FOH management experience. Candidate s",
+          "This position requires a baseline understanding of online marketing including Search Engine Marketing, Search Engine Optimization, and campaign analytics. The ideal candidate must be an analytical and"
+        ]
+      },
+      "description": {
+        "non_null_count": 123842,
+        "whitespace_only_count": 0,
+        "char_len_min": 2,
+        "char_len_median": 3435.0,
+        "char_len_mean": 3766.5,
+        "char_len_p95": 7688.899999999994,
+        "char_len_max": 23201,
+        "word_count_min": 1,
+        "word_count_median": 477.0,
+        "word_count_max": 3400,
+        "sample_size_for_regex": 123842,
+        "html_tag_rows_pct": 0.05,
+        "url_rows_pct": 17.22,
+        "non_ascii_rows_pct": 71.97,
+        "mojibake_or_replacement_rows_pct": 0.12
+      },
+      "salary_summary": {
+        "rows_with_any_salary": 36073,
+        "rows_with_any_salary_pct": 29.13,
+        "currency_distribution": [
+          {
+            "value": "USD",
+            "count": 36058
+          },
+          {
+            "value": "EUR",
+            "count": 6
+          },
+          {
+            "value": "CAD",
+            "count": 3
+          },
+          {
+            "value": "BBD",
+            "count": 2
+          },
+          {
+            "value": "AUD",
+            "count": 2
+          },
+          {
+            "value": "GBP",
+            "count": 2
+          }
+        ],
+        "pay_period_distribution": [
+          {
+            "value": "YEARLY",
+            "count": 20628
+          },
+          {
+            "value": "HOURLY",
+            "count": 14741
+          },
+          {
+            "value": "MONTHLY",
+            "count": 518
+          },
+          {
+            "value": "WEEKLY",
+            "count": 177
+          },
+          {
+            "value": "BIWEEKLY",
+            "count": 9
+          }
+        ],
+        "compensation_type_distribution": [
+          {
+            "value": "BASE_SALARY",
+            "count": 36073
+          }
+        ],
+        "numeric_stats": {
+          "min_salary": {
+            "non_null_count": 29793,
+            "min": 1.0,
+            "p25": 37.0,
+            "median": 60000.0,
+            "p75": 100000.0,
+            "max": 85000000.0,
+            "zero_or_negative_count": 0
+          },
+          "med_salary": {
+            "non_null_count": 6280,
+            "min": 0.0,
+            "p25": 18.94,
+            "median": 25.5,
+            "p75": 2510.5,
+            "max": 750000.0,
+            "zero_or_negative_count": 14
+          },
+          "max_salary": {
+            "non_null_count": 29793,
+            "min": 1.0,
+            "p25": 48.28,
+            "median": 80000.0,
+            "p75": 140000.0,
+            "max": 120000000.0,
+            "zero_or_negative_count": 0
+          },
+          "normalized_salary": {
+            "non_null_count": 36073,
+            "min": 0.0,
+            "p25": 52000.0,
+            "median": 81500.0,
+            "p75": 125000.0,
+            "max": 535600000.0,
+            "zero_or_negative_count": 14
+          }
+        }
+      },
+      "location": {
+        "unique": 8526,
+        "top_10": [
+          {
+            "value": "United States",
+            "count": 8125
+          },
+          {
+            "value": "New York, NY",
+            "count": 2756
+          },
+          {
+            "value": "Chicago, IL",
+            "count": 1834
+          },
+          {
+            "value": "Houston, TX",
+            "count": 1762
+          },
+          {
+            "value": "Dallas, TX",
+            "count": 1383
+          },
+          {
+            "value": "Atlanta, GA",
+            "count": 1363
+          },
+          {
+            "value": "Boston, MA",
+            "count": 1176
+          },
+          {
+            "value": "Austin, TX",
+            "count": 1083
+          },
+          {
+            "value": "Charlotte, NC",
+            "count": 1075
+          },
+          {
+            "value": "Phoenix, AZ",
+            "count": 1059
+          }
+        ]
+      },
+      "formatted_work_type": {
+        "distribution": [
+          {
+            "value": "Full-time",
+            "count": 98814
+          },
+          {
+            "value": "Contract",
+            "count": 12117
+          },
+          {
+            "value": "Part-time",
+            "count": 9696
+          },
+          {
+            "value": "Temporary",
+            "count": 1190
+          },
+          {
+            "value": "Internship",
+            "count": 983
+          },
+          {
+            "value": "Volunteer",
+            "count": 562
+          },
+          {
+            "value": "Other",
+            "count": 487
+          }
+        ]
+      },
+      "remote_allowed": {
+        "value_counts_incl_na": {
+          "nan": 108603,
+          "1.0": 15246
+        }
+      },
+      "sponsored": {
+        "value_counts": {
+          "0": 123849
+        }
+      },
+      "timestamps_ms": {
+        "listed_time": {
+          "non_null_count": 123849,
+          "min_utc": "2024-03-24 21:50:14",
+          "max_utc": "2024-04-20 00:26:56"
+        },
+        "original_listed_time": {
+          "non_null_count": 123849,
+          "min_utc": "2023-12-05 21:08:53",
+          "max_utc": "2024-04-20 00:26:43"
+        },
+        "expiry": {
+          "non_null_count": 123849,
+          "min_utc": "2024-04-12 06:30:48",
+          "max_utc": "2024-10-17 00:26:36"
+        },
+        "closed_time": {
+          "non_null_count": 1073,
+          "min_utc": "2024-04-05 19:38:52",
+          "max_utc": "2024-04-19 21:28:27"
+        }
+      },
+      "zip_code_dtype_note": "float64",
+      "fips_dtype_note": "float64"
+    },
+    "read_efficiency_benchmarks": {
+      "chunked_read": {
+        "chunksize": 25000,
+        "encoding_used": "utf-8",
+        "chunks_processed": 5,
+        "total_rows": 123849,
+        "elapsed_seconds": 27.85,
+        "peak_chunk_memory_mb": 197.47
+      },
+      "core_columns_read": {
+        "columns_loaded": 16,
+        "total_columns_available": 31,
+        "encoding_used": "utf-8",
+        "elapsed_seconds": 22.11,
+        "memory_usage_mb": 868.56
+      },
+      "full_read": {
+        "elapsed_seconds": 29.77,
+        "memory_usage_mb": 928.2
+      }
+    }
+  },
+  "common_fields_naukri_linkedin": [
+    {
+      "concept": "Job Identifier",
+      "naukri": "jobid / uniq_id",
+      "linkedin": "job_id",
+      "notes": "Different ID spaces; requires source prefix when combined."
+    },
+    {
+      "concept": "Job Title",
+      "naukri": "jobtitle",
+      "linkedin": "title",
+      "notes": "Direct semantic match; needs casing/whitespace normalization."
+    },
+    {
+      "concept": "Company Name",
+      "naukri": "company",
+      "linkedin": "company_name",
+      "notes": "Direct semantic match; LinkedIn also provides company_id."
+    },
+    {
+      "concept": "Job Description",
+      "naukri": "jobdescription",
+      "linkedin": "description",
+      "notes": "Direct semantic match; free text requiring cleaning."
+    },
+    {
+      "concept": "Skills",
+      "naukri": "skills",
+      "linkedin": "skills_desc (mostly missing; companion jobs/job_skills.csv exists)",
+      "notes": "Naukri stores delimited text; LinkedIn postings.csv rarely populates skills_desc."
+    },
+    {
+      "concept": "Experience",
+      "naukri": "experience (numeric year ranges, e.g., '2 - 5 yrs')",
+      "linkedin": "formatted_experience_level (categorical, e.g., 'Mid-Senior level')",
+      "notes": "Different representations; needs schema harmonization/mapping."
+    },
+    {
+      "concept": "Salary / Compensation",
+      "naukri": "payrate (free-text INR string or 'Not Disclosed')",
+      "linkedin": "min_salary, med_salary, max_salary, normalized_salary, pay_period, currency, compensation_type",
+      "notes": "Different currencies/formats; LinkedIn separates numeric fields and units."
+    },
+    {
+      "concept": "Location",
+      "naukri": "joblocation_address (often multi-city Indian locations)",
+      "linkedin": "location (mostly US city/state or 'United States'; plus zip_code, fips)",
+      "notes": "Different geographic scopes and formatting."
+    },
+    {
+      "concept": "Posting Date / Time",
+      "naukri": "postdate (timestamp string)",
+      "linkedin": "listed_time, original_listed_time (Unix epoch milliseconds)",
+      "notes": "Requires unified UTC datetime conversion."
+    },
+    {
+      "concept": "Industry",
+      "naukri": "industry",
+      "linkedin": "Not in postings.csv (companion jobs/job_industries.csv + mappings/industries.csv exist)",
+      "notes": "LinkedIn requires joining companion tables if industry is needed."
+    }
+  ],
+  "errors": []
+}
