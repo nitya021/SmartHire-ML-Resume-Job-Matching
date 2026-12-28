@@ -162,7 +162,6 @@ class JobRecommender:
     _jobs_df: pd.DataFrame | None = None
     _job_matrix: Any = None
     _source_indices: dict[str, np.ndarray] | None = None
-    _source_matrices: dict[str, Any] | None = None
 
     def fit(self, jobs_df: pd.DataFrame, text_column: str = "description") -> "JobRecommender":
         """Fit TF-IDF on valid job descriptions and cache sparse matrix & market indices."""
@@ -183,10 +182,6 @@ class JobRecommender:
             src: np.flatnonzero(df_valid["source"].to_numpy() == src)
             for src in sorted(df_valid["source"].unique().tolist())
         }
-        # Pre-slice per-market CSR matrices once so repeated market queries avoid copying
-        self._source_matrices = {
-            src: self._job_matrix[idxs] for src, idxs in self._source_indices.items()
-        }
         return self
 
     def _ensure_fitted(self) -> None:
@@ -195,7 +190,6 @@ class JobRecommender:
             or self._job_matrix is None
             or self.vectorizer is None
             or self._source_indices is None
-            or self._source_matrices is None
         ):
             raise RuntimeError("JobRecommender must be fitted before generating recommendations.")
 
@@ -255,7 +249,8 @@ class JobRecommender:
                 )
             candidate_idx = self._source_indices[src_key]
             query_vec = self.vectorizer.transform([str(resume_text)])
-            scores = linear_kernel(query_vec, self._source_matrices[src_key]).ravel()
+            target_matrix = self._job_matrix[candidate_idx]
+            scores = linear_kernel(query_vec, target_matrix).ravel()
         else:
             candidate_idx = np.arange(self.job_count)
             scores = self.score_all(resume_text)
@@ -332,11 +327,10 @@ def compute_title_proxy_precision_at_k(
 
     if source is not None:
         src_key = source.strip().lower()
-        if src_key not in recommender._source_matrices:
+        if src_key not in recommender._source_indices:
             raise ValueError(
-                f"Unknown source '{source}'. Expected one of {sorted(recommender._source_matrices.keys())}."
+                f"Unknown source '{source}'. Expected one of {sorted(recommender._source_indices.keys())}."
             )
-        target_matrix = recommender._source_matrices[src_key]
         candidate_idx = recommender._source_indices[src_key]
     else:
         src_key = None
