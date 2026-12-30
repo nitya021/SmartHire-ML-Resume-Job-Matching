@@ -26,7 +26,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-
+from huggingface_hub import hf_hub_download
 # Ensure project root is importable regardless of launch directory
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 if str(PROJECT_ROOT) not in sys.path:
@@ -263,23 +263,41 @@ def load_classifier_artifacts_safe(
     except Exception as exc:
         return None, None, f"Unable to load classifier artifacts: {exc}"
 
+def ensure_job_datasets() -> tuple[Path, Path]:
+    """Download processed job datasets from the public Hugging Face repository."""
+    repo_id = "nitya021/smarthire-job-data"
 
-def load_recommender_engine_safe(
-    naukri_path: Path = PROCESSED_NAUKRI_PATH,
-    linkedin_path: Path = PROCESSED_LINKEDIN_PATH,
-) -> tuple[JobRecommender | None, dict[str, Any] | None, str | None]:
-    """Load processed job datasets and fit the reusable TF-IDF JobRecommender safely."""
-    missing = [p.name for p in (naukri_path, linkedin_path) if not p.exists()]
-    if missing:
-        return (
-            None,
-            None,
-            f"Processed job dataset(s) not found: {', '.join(missing)}.",
+    naukri_path = Path(
+        hf_hub_download(
+            repo_id=repo_id,
+            repo_type="dataset",
+            filename="jobs_naukri_clean.csv",
         )
+    )
+
+    linkedin_path = Path(
+        hf_hub_download(
+            repo_id=repo_id,
+            repo_type="dataset",
+            filename="jobs_linkedin_clean.csv",
+        )
+    )
+
+    return naukri_path, linkedin_path
+def load_recommender_engine_safe(
+) -> tuple[JobRecommender | None, dict[str, Any] | None, str | None]:
+    """Download processed job datasets and initialize the recommender safely."""
     try:
-        corpus, load_stats = load_job_corpus(naukri_path, linkedin_path)
+        naukri_path, linkedin_path = ensure_job_datasets()
+
+        corpus, load_stats = load_job_corpus(
+            naukri_path,
+            linkedin_path,
+        )
         engine = JobRecommender().fit(corpus, text_column="description")
+
         return engine, load_stats, None
+
     except Exception as exc:
         return None, None, f"Unable to initialize job recommender: {exc}"
 
